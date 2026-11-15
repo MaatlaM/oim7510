@@ -59,12 +59,38 @@
     },
     {
       "id": "YuDR",
-      "code_hash": "e134c9ba9611aa9f72e28db582330fb4",
+      "code_hash": "7d7dfab58e9f3b4c9bbfecd0712fd142",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-much-of-its-budget-has-each-project-spent\">How much of its budget has each project spent?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"1-how-much-of-its-budget-has-each-project-spent\">1. How much of its budget has each project spent?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Qtng",
+      "code_hash": "51e64a63d4a8fe9047c65c3ad7c0bf0b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Qtng-0' random-id='fee721f3-5382-aa1c-d214-2e61668b84c0'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;project_id&#92;&quot;:3,&#92;&quot;name&#92;&quot;:&#92;&quot;Service Desk Reply Assistant&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;30000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;61374.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:204.6},{&#92;&quot;project_id&#92;&quot;:8,&#92;&quot;name&#92;&quot;:&#92;&quot;Support Metrics Warehouse&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;95000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;28237.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:29.7},{&#92;&quot;project_id&#92;&quot;:10,&#92;&quot;name&#92;&quot;:&#92;&quot;Sales Call Notes Search&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;160000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;31984.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:20.0},{&#92;&quot;project_id&#92;&quot;:5,&#92;&quot;name&#92;&quot;:&#92;&quot;Local SEO Content Planner&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;150000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;26720.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:17.8},{&#92;&quot;project_id&#92;&quot;:9,&#92;&quot;name&#92;&quot;:&#92;&quot;Returns Triage Workflow&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;130000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;19572.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:15.1},{&#92;&quot;project_id&#92;&quot;:4,&#92;&quot;name&#92;&quot;:&#92;&quot;Invoice Match Pipeline&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;180000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;25707.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:14.3},{&#92;&quot;project_id&#92;&quot;:2,&#92;&quot;name&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;240000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;30667.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:12.8},{&#92;&quot;project_id&#92;&quot;:6,&#92;&quot;name&#92;&quot;:&#92;&quot;Appointment No-Show Signals&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;220000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;27612.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:12.6},{&#92;&quot;project_id&#92;&quot;:1,&#92;&quot;name&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;175000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;21451.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:12.3},{&#92;&quot;project_id&#92;&quot;:7,&#92;&quot;name&#92;&quot;:&#92;&quot;Vendor Document Hub&#92;&quot;,&#92;&quot;budget&#92;&quot;:&#92;&quot;280000.00&#92;&quot;,&#92;&quot;spent&#92;&quot;:&#92;&quot;21286.00&#92;&quot;,&#92;&quot;pct_spent&#92;&quot;:7.6}]&quot;' data-total-rows='12' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;project_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;budget&quot;,[&quot;number&quot;,&quot;decimal[12,2]&quot;]],[&quot;spent&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;pct_spent&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hfgb",
+      "code_hash": "905dfe5b35a4f8995c382066dea6d116",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Reading \u201cspent\u201d as all expenses on record, Service Desk Reply Assistant (project 3) has spent the largest share of its budget, $61,374 against $30,000 (204.6%), while every other project has spent under 30% and projects 11 and 12 have spent nothing (0%).</span></span>"
           }
         }
       ],
@@ -72,12 +98,38 @@
     },
     {
       "id": "qHeM",
-      "code_hash": "81e8270df4a13219aba4e3f8e1d901d3",
+      "code_hash": "4fb8f30a99f2ffac40ab15694466bfdf",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-tasks-are-overdue-and-who-owns-them\">Which tasks are overdue, and who owns them?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"2-which-tasks-are-overdue-and-who-owns-them\">2. Which tasks are overdue, and who owns them?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LfNR",
+      "code_hash": "801e285f22ebb4cbcb4f9d6aa82a8b96",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='LfNR-0' random-id='81d684a8-39e0-623d-fbca-ba481fe3ae75'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;task_id&#92;&quot;:26,&#92;&quot;project&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Review access permissions and audit events for smart intake copilot&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2025-12-25&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Isabella Garcia&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:310},{&#92;&quot;task_id&#92;&quot;:236,&#92;&quot;project&#92;&quot;:&#92;&quot;Support Metrics Warehouse&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Review sample records and document edge cases for support metrics warehouse&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2025-12-27&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Lucas Martin&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:308},{&#92;&quot;task_id&#92;&quot;:21,&#92;&quot;project&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Fix an issue found during user acceptance testing for smart intake copilot&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-01-12&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Liam Thompson&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:292},{&#92;&quot;task_id&#92;&quot;:239,&#92;&quot;project&#92;&quot;:&#92;&quot;Support Metrics Warehouse&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Prepare a short product feedback summary for support metrics warehouse&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-01-16&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Amara Johnson&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:288},{&#92;&quot;task_id&#92;&quot;:56,&#92;&quot;project&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Review sample records and document edge cases for inventory forecast studio&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-01-24&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Noah Williams&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:280},{&#92;&quot;task_id&#92;&quot;:38,&#92;&quot;project&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Fix an issue found during user acceptance testing for smart intake copilot&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-02-10&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Isabella Garcia&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:263},{&#92;&quot;task_id&#92;&quot;:64,&#92;&quot;project&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Refine the prompt and compare response quality for inventory forecast studio&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-02-15&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Lucas Martin&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:258},{&#92;&quot;task_id&#92;&quot;:263,&#92;&quot;project&#92;&quot;:&#92;&quot;Returns Triage Workflow&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Build validation checks for incoming data for returns triage workflow&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-03-02&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Amara Johnson&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:243},{&#92;&quot;task_id&#92;&quot;:264,&#92;&quot;project&#92;&quot;:&#92;&quot;Returns Triage Workflow&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Test the latest workflow with a customer for returns triage workflow&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-03-08&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Amara Johnson&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:237},{&#92;&quot;task_id&#92;&quot;:4,&#92;&quot;project&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;description&#92;&quot;:&#92;&quot;Share a progress update with the project team for smart intake copilot&#92;&quot;,&#92;&quot;due_date&#92;&quot;:&#92;&quot;2026-03-13&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Sofia Chen&#92;&quot;,&#92;&quot;days_overdue&#92;&quot;:232}]&quot;' data-total-rows='80' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;task_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;project&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;description&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;due_date&quot;,[&quot;date&quot;,&quot;date&quot;]],[&quot;assignee&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;days_overdue&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHLS",
+      "code_hash": "ac5c41aaf0a71aa8f566902bd117c8ec",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Counting a task as overdue when it is not completed and its due date is before 2026-10-31, 80 tasks are overdue, 12 of them with no owner; the oldest is task 26 on Smart Intake Copilot, owned by Isabella Garcia, 310 days past its due date of 2025-12-25.</span></span>"
           }
         }
       ],
@@ -85,12 +137,51 @@
     },
     {
       "id": "CDKp",
-      "code_hash": "acc8afe586879ec447c23be6f3053f92",
+      "code_hash": "40ab0240242b2e183d09d78957cbb7c5",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-hours-a-week-does-each-person-give-to-active-projects-and-who-is-above-40\">How many hours a week does each person give to active projects, and who is above 40?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"3-how-many-hours-a-week-does-each-person-give-to-active-projects-and-who-is-above-40\">3. How many hours a week does each person give to active projects, and who is above 40?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iKdD",
+      "code_hash": "d0281ff63fc6aa408794e4e0fd1ed907",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='iKdD-0' random-id='3f928ddd-f02f-2d4e-e9d7-8a9cc40bef03'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;person_id&#92;&quot;:5,&#92;&quot;person&#92;&quot;:&#92;&quot;Isabella Garcia&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;53&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:4,&#92;&quot;person&#92;&quot;:&#92;&quot;Noah Williams&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;50&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:3,&#92;&quot;person&#92;&quot;:&#92;&quot;Sofia Chen&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;46&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:8,&#92;&quot;person&#92;&quot;:&#92;&quot;Lucas Martin&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;37&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:9,&#92;&quot;person&#92;&quot;:&#92;&quot;Amara Johnson&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;35&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:7,&#92;&quot;person&#92;&quot;:&#92;&quot;Olivia Reed&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;32&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:10,&#92;&quot;person&#92;&quot;:&#92;&quot;Benjamin Davis&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;32&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:6,&#92;&quot;person&#92;&quot;:&#92;&quot;Liam Thompson&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;30&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:11,&#92;&quot;person&#92;&quot;:&#92;&quot;Chloe Wilson&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;29&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:12,&#92;&quot;person&#92;&quot;:&#92;&quot;Alexander Moore&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;27&#92;&quot;}]&quot;' data-total-rows='25' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;person_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;person&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;active_hours&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mNrt",
+      "code_hash": "7db73235736b40958486f903e1c31e4b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='mNrt-0' random-id='85678959-7e97-f482-026b-dfc353f183ed'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;person_id&#92;&quot;:5,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Isabella&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Garcia&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;53&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:4,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Noah&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Williams&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;50&#92;&quot;},{&#92;&quot;person_id&#92;&quot;:3,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Sofia&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Chen&#92;&quot;,&#92;&quot;active_hours&#92;&quot;:&#92;&quot;46&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;person_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;first_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;last_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;active_hours&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vcBE",
+      "code_hash": "16f0c508737e97495b0efb5a2d5a9e3b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Counting only projects whose status is active, 13 of the 25 people have active-project hours, and three are above 40 a week: Isabella Garcia (53), Noah Williams (50) and Sofia Chen (46).</span></span>"
           }
         }
       ],
@@ -98,12 +189,38 @@
     },
     {
       "id": "Jsey",
-      "code_hash": "b846667a2613214ea11598017f69ce09",
+      "code_hash": "4389eb86c59722e59c8135dc62a70142",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-expense-categories-cost-more-than-average-over-the-last-90-days\">Which expense categories cost more than average over the last 90 days?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"4-which-expense-categories-cost-more-than-average-over-the-last-90-days\">4. Which expense categories cost more than average over the last 90 days?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wWiu",
+      "code_hash": "e42314c02781a074f560ebff0dd30cf1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='wWiu-0' random-id='47646ca6-2ac2-c9af-0bd1-a57fc627496c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;category&#92;&quot;:&#92;&quot;data labeling&#92;&quot;,&#92;&quot;total&#92;&quot;:&#92;&quot;66275.00&#92;&quot;,&#92;&quot;average_of_categories&#92;&quot;:44965.25},{&#92;&quot;category&#92;&quot;:&#92;&quot;GPU cloud&#92;&quot;,&#92;&quot;total&#92;&quot;:&#92;&quot;65887.00&#92;&quot;,&#92;&quot;average_of_categories&#92;&quot;:44965.25}]&quot;' data-total-rows='2' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;category&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;average_of_categories&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "XbUT",
+      "code_hash": "aace0cdd2ebbddb0cb59572717aca52f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Over the 90 days ending 2026-10-31 (2026-08-03 to 2026-10-31), two categories are above the category average of $44,965.25: data labeling at $66,275 and GPU cloud at $65,887.</span></span>"
           }
         }
       ],
@@ -111,12 +228,12 @@
     },
     {
       "id": "gEiW",
-      "code_hash": "6f6e05fba17961b31f46f325e86a5060",
+      "code_hash": "e8ecff249ab10c3af8d797bd80555aa7",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-projects-have-no-expenses-at-all\">Which projects have no expenses at all?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"5-which-projects-have-no-expenses-at-all\">5. Which projects have no expenses at all?</h2></span>"
           }
         }
       ],
@@ -124,12 +241,12 @@
     },
     {
       "id": "sNqX",
-      "code_hash": "6a2ac0960ffeb81c821946bc0001bb17",
+      "code_hash": "264d75d71b9413552ee0c6647591045a",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-tasks-and-how-much-spending-does-each-project-have\">How many tasks and how much spending does each project have?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"6-how-many-tasks-and-how-much-spending-does-each-project-have\">6. How many tasks and how much spending does each project have?</h2></span>"
           }
         }
       ],
@@ -137,12 +254,12 @@
     },
     {
       "id": "ecQm",
-      "code_hash": "f54f49bf91c127273f2416faa5f58ece",
+      "code_hash": "14d56ee44b16dbc603240300015f12f9",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-tasks-are-assigned-to-someone-who-doesnt-work-on-that-project\">Which tasks are assigned to someone who doesn't work on that project?</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"7-which-tasks-are-assigned-to-someone-who-doesnt-work-on-that-project\">7. Which tasks are assigned to someone who doesn't work on that project?</h2></span>"
           }
         }
       ],
@@ -150,12 +267,12 @@
     },
     {
       "id": "hxtb",
-      "code_hash": "a35aaadfa31ac6a0d3fed9513b5bb634",
+      "code_hash": "8cc42acb6e8b2c9bb87ad477d48b63e3",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"own-question\">Own question:</h2></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"8-own-question\">8. Own question:</h2></span>"
           }
         }
       ],
