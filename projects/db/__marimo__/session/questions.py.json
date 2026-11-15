@@ -1,0 +1,243 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.24.2",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "3e751478c4d061bb05e749ad4cdd3aca",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "fnGy",
+      "code_hash": "05c7196ca6ab8e557b0c78302945dd29",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gGQE",
+      "code_hash": "2a678b35b23422c24afa3622948cdcd5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pusr",
+      "code_hash": "b4eca6ce0dd2d51153f7910606b4809e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Every date window counts back from as_of, 2026-10-31. \u201cThe last 90 days\u201d means the 90 days ending on that date (2026-08-03 to 2026-10-31).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YuDR",
+      "code_hash": "e134c9ba9611aa9f72e28db582330fb4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-much-of-its-budget-has-each-project-spent\">How much of its budget has each project spent?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qHeM",
+      "code_hash": "81e8270df4a13219aba4e3f8e1d901d3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-tasks-are-overdue-and-who-owns-them\">Which tasks are overdue, and who owns them?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CDKp",
+      "code_hash": "acc8afe586879ec447c23be6f3053f92",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-hours-a-week-does-each-person-give-to-active-projects-and-who-is-above-40\">How many hours a week does each person give to active projects, and who is above 40?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Jsey",
+      "code_hash": "b846667a2613214ea11598017f69ce09",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-expense-categories-cost-more-than-average-over-the-last-90-days\">Which expense categories cost more than average over the last 90 days?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gEiW",
+      "code_hash": "6f6e05fba17961b31f46f325e86a5060",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-projects-have-no-expenses-at-all\">Which projects have no expenses at all?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "sNqX",
+      "code_hash": "6a2ac0960ffeb81c821946bc0001bb17",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-tasks-and-how-much-spending-does-each-project-have\">How many tasks and how much spending does each project have?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecQm",
+      "code_hash": "f54f49bf91c127273f2416faa5f58ece",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-tasks-are-assigned-to-someone-who-doesnt-work-on-that-project\">Which tasks are assigned to someone who doesn't work on that project?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hxtb",
+      "code_hash": "a35aaadfa31ac6a0d3fed9513b5bb634",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"own-question\">Own question:</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hpPp",
+      "code_hash": "3148948053489f46440466d7300d82de",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-i-know-these-numbers-are-right\">How I Know These Numbers Are Right</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gWYT",
+      "code_hash": "2e94e5164c5a1d1b8d9effb34eed6d25",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"working-with-the-agent\">Working With the Agent</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "XJTf",
+      "code_hash": "ce6cd463543d5ecadd7dcd289f339513",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"reading-it-back\">Reading It Back</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AkAJ",
+      "code_hash": "22a59f56542e4a3939e940d356e307fc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Question I picked:</strong> Question 2, overdue tasks with the project name and the assignee's name. It joins three tables: <code>tasks</code>, <code>projects</code> and <code>people</code>.</span>\n<span class=\"paragraph\"><strong>Prediction:</strong> Before filtering or grouping, the joins will produce 285 rows.</span>\n<span class=\"paragraph\"><strong>Why:</strong> <code>tasks</code> has 285 rows. Each task belongs to exactly one project, because <code>project_id</code> is <code>NOT NULL</code> and a foreign key, so every task finds its project, and none can match twice, since <code>project_id</code> is the primary key of <code>projects</code>. Joining <code>projects</code> therefore will not change the row count. Each task has at most one assignee, and 34 tasks have none. I'll join <code>people</code> with a <code>LEFT JOIN</code>, so the unassigned tasks will remain in the results, and the count will stay at 285. With a plain <code>JOIN</code>, the 34 unassigned tasks would drop out, leaving 251.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "HCVR",
+      "code_hash": "6968396dd190f15eb8707144fbcb59cc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"going-further\">Going Further</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "GOhD",
+      "code_hash": "2c9846fe6913135a2cd74458f3c30b52",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"time-spent\">Time Spent</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
