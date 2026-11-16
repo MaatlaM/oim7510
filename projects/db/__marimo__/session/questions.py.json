@@ -240,6 +240,32 @@
       "console": []
     },
     {
+      "id": "ribT",
+      "code_hash": "e2f850d75c5ea4f039150648cf54cb5d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ribT-0' random-id='3bd9b6f9-8859-a0da-8d3a-5b3bbb962e09'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;project_id&#92;&quot;:11,&#92;&quot;name&#92;&quot;:&#92;&quot;Quick Quote Builder Pilot&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;planned&#92;&quot;,&#92;&quot;start_date&#92;&quot;:&#92;&quot;2026-10-15&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:12,&#92;&quot;name&#92;&quot;:&#92;&quot;Team Knowledge Base Refresh&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;planned&#92;&quot;,&#92;&quot;start_date&#92;&quot;:&#92;&quot;2026-10-20&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;project_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;status&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;start_date&quot;,[&quot;date&quot;,&quot;date&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WTYu",
+      "code_hash": "98739247ceb96d4f0ed215e0493ff7ab",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Only two projects have no recorded expenses, Quick Quote Builder Pilot (ID 11) and Team Knowledge Base Refresh (ID 12), and both are still in \u201cplanned\u201d status with start dates of 15 and 20 October 2026, so the lack of spend is expected and doesn\u2019t suggest missing cost data.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "sNqX",
       "code_hash": "264d75d71b9413552ee0c6647591045a",
       "outputs": [
@@ -247,6 +273,45 @@
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"6-how-many-tasks-and-how-much-spending-does-each-project-have\">6. How many tasks and how much spending does each project have?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "QRzA",
+      "code_hash": "29785225ad8304d94847f757d6c13f8f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='QRzA-0' random-id='e7c1e1e4-e7fe-976c-f1b2-dd1eeda95a58'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;project_id&#92;&quot;:1,&#92;&quot;name&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:38,&#92;&quot;tasks_counted_alone&#92;&quot;:38,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;21451.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;21451.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:2,&#92;&quot;name&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:36,&#92;&quot;tasks_counted_alone&#92;&quot;:36,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;30667.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;30667.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:3,&#92;&quot;name&#92;&quot;:&#92;&quot;Service Desk Reply Assistant&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:35,&#92;&quot;tasks_counted_alone&#92;&quot;:35,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;61374.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;61374.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:4,&#92;&quot;name&#92;&quot;:&#92;&quot;Invoice Match Pipeline&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:34,&#92;&quot;tasks_counted_alone&#92;&quot;:34,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;25707.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;25707.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:5,&#92;&quot;name&#92;&quot;:&#92;&quot;Local SEO Content Planner&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:32,&#92;&quot;tasks_counted_alone&#92;&quot;:32,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;26720.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;26720.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:6,&#92;&quot;name&#92;&quot;:&#92;&quot;Appointment No-Show Signals&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:31,&#92;&quot;tasks_counted_alone&#92;&quot;:31,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;27612.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;27612.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:7,&#92;&quot;name&#92;&quot;:&#92;&quot;Vendor Document Hub&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:28,&#92;&quot;tasks_counted_alone&#92;&quot;:28,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;21286.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;21286.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:8,&#92;&quot;name&#92;&quot;:&#92;&quot;Support Metrics Warehouse&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:18,&#92;&quot;tasks_counted_alone&#92;&quot;:18,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;28237.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;28237.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:9,&#92;&quot;name&#92;&quot;:&#92;&quot;Returns Triage Workflow&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:16,&#92;&quot;tasks_counted_alone&#92;&quot;:16,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;19572.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;19572.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:10,&#92;&quot;name&#92;&quot;:&#92;&quot;Sales Call Notes Search&#92;&quot;,&#92;&quot;n_tasks&#92;&quot;:14,&#92;&quot;tasks_counted_alone&#92;&quot;:14,&#92;&quot;total_expenses&#92;&quot;:&#92;&quot;31984.00&#92;&quot;,&#92;&quot;expenses_counted_alone&#92;&quot;:&#92;&quot;31984.00&#92;&quot;}]&quot;' data-total-rows='12' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;project_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;n_tasks&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;tasks_counted_alone&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_expenses&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;expenses_counted_alone&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SGzh",
+      "code_hash": "624598786fb347f0d022aa1c5485687b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='SGzh-0' random-id='0d1e865b-a40a-9674-022d-b2fb2461927e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;project_id&#92;&quot;:1,&#92;&quot;tasks_naive&#92;&quot;:684,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;815138.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:2,&#92;&quot;tasks_naive&#92;&quot;:648,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;1104012.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:3,&#92;&quot;tasks_naive&#92;&quot;:630,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;2148090.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:4,&#92;&quot;tasks_naive&#92;&quot;:612,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;874038.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:5,&#92;&quot;tasks_naive&#92;&quot;:576,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;855040.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:6,&#92;&quot;tasks_naive&#92;&quot;:558,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;855972.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:7,&#92;&quot;tasks_naive&#92;&quot;:504,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;596008.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:8,&#92;&quot;tasks_naive&#92;&quot;:324,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;508266.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:9,&#92;&quot;tasks_naive&#92;&quot;:288,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;313152.00&#92;&quot;},{&#92;&quot;project_id&#92;&quot;:10,&#92;&quot;tasks_naive&#92;&quot;:252,&#92;&quot;expenses_naive&#92;&quot;:&#92;&quot;447776.00&#92;&quot;}]&quot;' data-total-rows='12' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;project_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;tasks_naive&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;expenses_naive&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cIie",
+      "code_hash": "405ad772b90eeb113f6d38936952566a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Smart Intake Copilot has the most tasks (38) and Service Desk Reply Assistant the most spending ($61,374); on all 12 rows, the task count and the spending total match the same figures counted on their own, so the joins added nothing and lost nothing.</span>\n<span class=\"paragraph\">The naive version joins tasks and expenses to projects in a single step, so each task row is repeated once for every expense row on that project. Every project with spending has 18 expense records, so task counts are inflated exactly 18\u00d7 (Smart Intake Copilot shows 684 instead of 38). Expenses are multiplied by the number of tasks (Service Desk Reply Assistant shows $2,148,090 instead of $61,374, or 35\u00d7), and the two projects with no expenses show non instead of $0. That\u2019s why the query above totals tasks and expenses separately before joining them, and why its \u201ccounted alone\u201d columns match.</span></span>"
           }
         }
       ],
@@ -266,13 +331,78 @@
       "console": []
     },
     {
-      "id": "hxtb",
-      "code_hash": "8cc42acb6e8b2c9bb87ad477d48b63e3",
+      "id": "plRm",
+      "code_hash": "faf2daeefa7b1a005215e11e880d833d",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"8-own-question\">8. Own question:</h2></span>"
+            "text/html": "<marimo-ui-element object-id='plRm-0' random-id='50530a99-aa17-920b-9fa0-8a506912ee2f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;task_id&#92;&quot;:1,&#92;&quot;project&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Mateo Baker&#92;&quot;,&#92;&quot;created_date&#92;&quot;:&#92;&quot;2026-06-30&#92;&quot;},{&#92;&quot;task_id&#92;&quot;:39,&#92;&quot;project&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;assignee&#92;&quot;:&#92;&quot;Grace Adams&#92;&quot;,&#92;&quot;created_date&#92;&quot;:&#92;&quot;2026-09-22&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;task_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;project&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;assignee&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;created_date&quot;,[&quot;date&quot;,&quot;date&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "txMi",
+      "code_hash": "29a23da2e83a21dab7a90473f4c7dbc9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">As planned in Part A, the rule is broken in exactly two rows: task 1 (Smart Intake Copilot, Mateo Baker) and task 39 (Inventory Forecast Studio, Grace Adams). Neither Mateo Baker nor Grace Adams works on any active project (both show 0 hours in question 3), yet each owns one of these overdue tasks: task 1 is 109 days late and task 39 is 19 days late. Each task should be reassigned to a project member, or the person added to the project.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hxtb",
+      "code_hash": "aebc5c0f3f96fce375c2153fc1790aa5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"8-own-question-which-projects-finish-their-tasks-on-time\">8. Own question: Which projects finish their tasks on time?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NZfJ",
+      "code_hash": "641e539dce4ee2a8115f66bfbe6d4ba8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='NZfJ-0' random-id='671d2cba-013c-c669-4fe4-ac5a95748d4b'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;project_id&#92;&quot;:10,&#92;&quot;name&#92;&quot;:&#92;&quot;Sales Call Notes Search&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:8,&#92;&quot;on_time&#92;&quot;:&#92;&quot;1&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:12.5},{&#92;&quot;project_id&#92;&quot;:4,&#92;&quot;name&#92;&quot;:&#92;&quot;Invoice Match Pipeline&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:24,&#92;&quot;on_time&#92;&quot;:&#92;&quot;4&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:16.7},{&#92;&quot;project_id&#92;&quot;:1,&#92;&quot;name&#92;&quot;:&#92;&quot;Smart Intake Copilot&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:21,&#92;&quot;on_time&#92;&quot;:&#92;&quot;4&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:19.0},{&#92;&quot;project_id&#92;&quot;:8,&#92;&quot;name&#92;&quot;:&#92;&quot;Support Metrics Warehouse&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:12,&#92;&quot;on_time&#92;&quot;:&#92;&quot;3&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:25.0},{&#92;&quot;project_id&#92;&quot;:3,&#92;&quot;name&#92;&quot;:&#92;&quot;Service Desk Reply Assistant&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:26,&#92;&quot;on_time&#92;&quot;:&#92;&quot;8&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:30.8},{&#92;&quot;project_id&#92;&quot;:2,&#92;&quot;name&#92;&quot;:&#92;&quot;Inventory Forecast Studio&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:22,&#92;&quot;on_time&#92;&quot;:&#92;&quot;7&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:31.8},{&#92;&quot;project_id&#92;&quot;:5,&#92;&quot;name&#92;&quot;:&#92;&quot;Local SEO Content Planner&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:22,&#92;&quot;on_time&#92;&quot;:&#92;&quot;8&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:36.4},{&#92;&quot;project_id&#92;&quot;:7,&#92;&quot;name&#92;&quot;:&#92;&quot;Vendor Document Hub&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:21,&#92;&quot;on_time&#92;&quot;:&#92;&quot;8&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:38.1},{&#92;&quot;project_id&#92;&quot;:6,&#92;&quot;name&#92;&quot;:&#92;&quot;Appointment No-Show Signals&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:23,&#92;&quot;on_time&#92;&quot;:&#92;&quot;11&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:47.8},{&#92;&quot;project_id&#92;&quot;:9,&#92;&quot;name&#92;&quot;:&#92;&quot;Returns Triage Workflow&#92;&quot;,&#92;&quot;completed_tasks&#92;&quot;:10,&#92;&quot;on_time&#92;&quot;:&#92;&quot;5&#92;&quot;,&#92;&quot;pct_on_time&#92;&quot;:50.0}]&quot;' data-total-rows='12' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;project_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;completed_tasks&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;on_time&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;pct_on_time&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "KGfV",
+      "code_hash": "2a7144bfe27dd74beadf4669773e8916",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='KGfV-0' random-id='44090d4e-159b-9898-09da-7d639d07f457'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;completed_tasks&#92;&quot;:191,&#92;&quot;on_time&#92;&quot;:61}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;completed_tasks&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;on_time&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHAZ",
+      "code_hash": "e32c9c54d7185bd5a56493c999e081f0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Here \u201con time\u201d means a task was completed on or before its due date, and only completed tasks are counted, since open overdue tasks are covered in Q2. Of the ten projects with meaningful volume, none finishes more than half its tasks on time: rates range from 12.5% for Sales Call Notes Search (1 of 8) to 50% for Returns Triage Workflow (5 of 10). Overall, only 61 of 191 completed tasks (32%) met their deadline. The two planned projects show 100%, but each has only one completed task, so those rates can\u2019t be meaningfully compared with the rest.</span></span>"
           }
         }
       ],

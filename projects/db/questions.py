@@ -190,10 +190,84 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask):
+    ask("""
+        SELECT p.project_id, p.name, p.status, p.start_date
+        FROM projects p
+        LEFT JOIN expenses e USING (project_id)
+        WHERE e.expense_id IS NULL
+        ORDER BY p.project_id
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Only two projects have no recorded expenses, Quick Quote Builder Pilot (ID 11) and Team Knowledge Base Refresh (ID 12), and both are still in “planned” status with start dates of 15 and 20 October 2026, so the lack of spend is expected and doesn’t suggest missing cost data.
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
     ## 6. How many tasks and how much spending does each project have?
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        WITH task_counts AS (
+            SELECT project_id, count(*) AS n_tasks
+            FROM tasks
+            GROUP BY project_id
+        ),
+        expense_totals AS (
+            SELECT project_id, sum(amount) AS total_expenses
+            FROM expenses
+            GROUP BY project_id
+        )
+        SELECT p.project_id,
+               p.name,
+               coalesce(tc.n_tasks, 0) AS n_tasks,
+               (SELECT count(*) FROM tasks t
+                WHERE t.project_id = p.project_id) AS tasks_counted_alone,
+               coalesce(et.total_expenses, 0) AS total_expenses,
+               (SELECT coalesce(sum(amount), 0) FROM expenses e
+                WHERE e.project_id = p.project_id) AS expenses_counted_alone
+        FROM projects p
+        LEFT JOIN task_counts tc USING (project_id)
+        LEFT JOIN expense_totals et USING (project_id)
+        ORDER BY p.project_id
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT p.project_id,
+               count(t.task_id) AS tasks_naive,
+               sum(e.amount)    AS expenses_naive
+        FROM projects p
+        LEFT JOIN tasks t    USING (project_id)
+        LEFT JOIN expenses e USING (project_id)
+        GROUP BY p.project_id
+        ORDER BY p.project_id
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Smart Intake Copilot has the most tasks (38) and Service Desk Reply Assistant the most spending ($61,374); on all 12 rows, the task count and the spending total match the same figures counted on their own, so the joins added nothing and lost nothing.
+
+    The naive version joins tasks and expenses to projects in a single step, so each task row is repeated once for every expense row on that project. Every project with spending has 18 expense records, so task counts are inflated exactly 18× (Smart Intake Copilot shows 684 instead of 38). Expenses are multiplied by the number of tasks (Service Desk Reply Assistant shows $2,148,090 instead of $61,374, or 35×), and the two projects with no expenses show non instead of $0. That’s why the query above totals tasks and expenses separately before joining them, and why its “counted alone” columns match.
     """)
     return
 
@@ -206,10 +280,72 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask):
+    ask("""
+        SELECT t.task_id,
+               pr.name AS project,
+               p.first_name || ' ' || p.last_name AS assignee,
+               t.created_date
+        FROM tasks t
+        JOIN projects pr ON pr.project_id = t.project_id
+        JOIN people p    ON p.person_id  = t.assignee_id
+        LEFT JOIN assignments a
+               ON a.project_id = t.project_id AND a.person_id = t.assignee_id
+        WHERE a.person_id IS NULL
+        ORDER BY t.task_id
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    ## 8. Own question:
+    As planned in Part A, the rule is broken in exactly two rows: task 1 (Smart Intake Copilot, Mateo Baker) and task 39 (Inventory Forecast Studio, Grace Adams). Neither Mateo Baker nor Grace Adams works on any active project (both show 0 hours in question 3), yet each owns one of these overdue tasks: task 1 is 109 days late and task 39 is 19 days late. Each task should be reassigned to a project member, or the person added to the project.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## 8. Own question: Which projects finish their tasks on time?
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT pr.project_id,
+               pr.name,
+               count(*) AS completed_tasks,
+               sum(CASE WHEN t.completed_date <= t.due_date THEN 1 ELSE 0 END) AS on_time,
+               round(100.0 * sum(CASE WHEN t.completed_date <= t.due_date THEN 1 ELSE 0 END)
+                     / count(*), 1) AS pct_on_time
+        FROM tasks t
+        JOIN projects pr ON pr.project_id = t.project_id
+        WHERE t.completed_date IS NOT NULL
+        GROUP BY pr.project_id, pr.name
+        ORDER BY pct_on_time
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT count(*) FILTER (WHERE completed_date IS NOT NULL) AS completed_tasks,
+               count(*) FILTER (WHERE completed_date <= due_date) AS on_time
+        FROM tasks
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Here “on time” means a task was completed on or before its due date, and only completed tasks are counted, since open overdue tasks are covered in Q2. Of the ten projects with meaningful volume, none finishes more than half its tasks on time: rates range from 12.5% for Sales Call Notes Search (1 of 8) to 50% for Returns Triage Workflow (5 of 10). Overall, only 61 of 191 completed tasks (32%) met their deadline. The two planned projects show 100%, but each has only one completed task, so those rates can’t be meaningfully compared with the rest.
     """)
     return
 
