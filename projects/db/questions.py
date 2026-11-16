@@ -11,7 +11,7 @@ def _():
     import polars as pl
     import altair as alt
 
-    return duckdb, mo
+    return alt, duckdb, mo
 
 
 @app.cell
@@ -361,7 +361,109 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    **Check 1**
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT project_id, name
+        FROM projects
+        WHERE project_id NOT IN (SELECT project_id FROM expenses)
+        ORDER BY project_id
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    I reached question 5’s answer a second way, using NOT IN instead of a LEFT JOIN. Both return projects 11 and 12, which are also the only two projects showing $0 spent in Q1.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Check 2**
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        WITH per_project AS (
+            SELECT pr.project_id,
+                   count(*) AS completed_tasks,
+                   sum(CASE WHEN t.completed_date <= t.due_date THEN 1 ELSE 0 END) AS on_time
+            FROM tasks t
+            JOIN projects pr ON pr.project_id = t.project_id
+            WHERE t.completed_date IS NOT NULL
+            GROUP BY pr.project_id
+        )
+        SELECT sum(completed_tasks) AS completed_summed_by_project,
+               (SELECT count(*) FROM tasks WHERE completed_date IS NOT NULL) AS completed_counted_alone,
+               sum(on_time) AS on_time_summed_by_project,
+               (SELECT count(*) FROM tasks WHERE completed_date <= due_date) AS on_time_counted_alone
+        FROM per_project
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    I summed question 8’s per-project rows and counted the whole tasks table directly. Both give 191 completed tasks and 61 on time, so the grouping didn’t lose or double-count any task.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     ## Working With the Agent
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **What it gave me.**
+
+    I asked Copilot, in a new chat with no hints, for question 4: expenses by category over the last 90 days, keeping the categories above the average of the category totals. Its query (the cell below) counts the 90 days back from `CURRENT_DATE`.
+
+    **What I changed.**
+
+    I kept my own version in question 4, which counts back from `as_of` (2026-10-31) instead of today.
+
+    **How I knew.**
+
+    Run on 2026-11-15, Copilot's window is 2026-08-18 to 2026-11-15, so it misses the 15 days from 2026-08-03 to 2026-08-17. It returns GPU cloud at $57,531 and data labeling at $54,069, against $65,887 and $66,275 in question 4, so it not only lowers both totals but reverses which category costs more. It runs without any error, and it would return a different answer every day it was run, which is the `current_date` trap in handbook B §12. Its half-open date range is correct; only the date it counts back from is wrong.
+
+    I also asked Copilot for question 6. It totalled the tasks and the expenses separately before combining them, the same approach as my query. That avoids double counting: combining both lists in one step would have paired every task with every expense, so Smart Intake Copilot would show 684 tasks instead of 38 (my naive cell shows this). I verified Copilot’s approach against the “counted alone” columns in question 6, which match on all 12 projects.
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        WITH category_totals AS (
+            SELECT category, SUM(amount) AS total_amount
+            FROM expenses
+            WHERE expense_date >= CURRENT_DATE - INTERVAL 89 DAY
+              AND expense_date < CURRENT_DATE + INTERVAL 1 DAY
+            GROUP BY category
+        )
+        SELECT category, total_amount
+        FROM category_totals
+        WHERE total_amount > (SELECT AVG(total_amount) FROM category_totals)
+        ORDER BY total_amount DESC
     """)
     return
 
@@ -386,6 +488,32 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask):
+    ask("""
+        SELECT
+            (SELECT count(*)
+             FROM tasks t
+             JOIN projects pr ON pr.project_id = t.project_id
+             LEFT JOIN people p ON p.person_id = t.assignee_id) AS with_left_join,
+            (SELECT count(*)
+             FROM tasks t
+             JOIN projects pr ON pr.project_id = t.project_id
+             JOIN people p ON p.person_id = t.assignee_id) AS with_plain_join
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    My prediction of 285 rows matched. The LEFT JOIN returns 285 because it keeps every task, including the 34 with no assignee; each task matches exactly one project and at most one person, so no row is lost or duplicated. The plain JOIN returns 251, because it drops the 34 tasks with no assignee, which is the alternative I predicted.
+
+    One row of Q2’s result is one overdue, incomplete task, with its project’s name, its assignee’s name (or “unassigned”), and how many days past its due date it is as of 2026-10-31.
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
@@ -397,7 +525,103 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    **Chart: Q1 as a bar chart, with both axes titled.**
+    """)
+    return
+
+
+@app.cell
+def _(alt, ask, mo):
+    _spend = ask("""
+        SELECT p.name,
+               round(100.0 * coalesce(sum(e.amount), 0) / p.budget, 1) AS pct_spent
+        FROM projects p
+        LEFT JOIN expenses e USING (project_id)
+        GROUP BY p.name, p.budget
+    """)
+    mo.ui.altair_chart(
+        _spend.plot.bar(
+            x=alt.X("pct_spent", title="Share of budget spent (%)"),
+            y=alt.Y("name", sort="-x", title="Project"),
+        ).properties(title="Service Desk Reply Assistant has spent twice its budget")
+    )
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The chart shows question 1 at a glance: Service Desk Reply Assistant has spent 204.6% of its budget, more than seven times the next project (Support Metrics Warehouse at 29.7%), and every other project is under 30%. A table of percentages hides how far apart the first two rows are; the bar lengths make it obvious.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Dropdown: pick a project and see its tasks.**
+    """)
+    return
+
+
+@app.cell
+def _(ask, mo):
+    project_picker = mo.ui.dropdown(
+        options=ask("SELECT name FROM projects ORDER BY name")["name"].to_list(),
+        value="Service Desk Reply Assistant",
+        label="Project",
+    )
+    project_picker
+    return (project_picker,)
+
+
+@app.cell
+def _(ask, project_picker):
+    ask(f"""
+        SELECT t.task_id,
+               t.description,
+               t.due_date,
+               t.completed_date,
+               coalesce(p.first_name || ' ' || p.last_name, '(unassigned)') AS assignee
+        FROM tasks t
+        JOIN projects pr ON pr.project_id = t.project_id
+        LEFT JOIN people p ON p.person_id = t.assignee_id
+        WHERE pr.name = '{project_picker.value}'
+        ORDER BY t.due_date
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The dropdown lets someone pick a project and see its tasks without editing any code. For Service Desk Reply Assistant it lists 35 tasks, which matches question 6, and 9 of them are not yet completed.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Summary.**
+
+    I tried two directions from the list: a chart of an answer with both axes titled, and a control that changes what a query returns.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     ## Time Spent
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    About 10 hours outside class.
     """)
     return
 
