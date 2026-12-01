@@ -326,7 +326,87 @@ def _(mo):
 
 
 @app.cell
-def _():
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT t.TerritoryID, t.TerritoryDescription
+        FROM territories AS t
+        LEFT JOIN employee_territories AS et
+            ON et.TerritoryID = t.TerritoryID
+        WHERE et.EmployeeID IS NULL
+        ORDER BY t.TerritoryDescription
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Notes**
+
+    The query starts from every territory and uses a LEFT JOIN to attach the employees who cover it. A territory that nobody covers still appears, with NULL in the columns from employee_territories. WHERE et.EmployeeID IS NULL keeps only those rows. The result is four territories with no employee: Columbia, Bentonville, Dallas and Austin.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT e.EmployeeID, e.FirstName, e.LastName,
+               count(*) AS territories
+        FROM employees AS e
+        JOIN employee_territories AS et
+            ON et.EmployeeID = e.EmployeeID
+        GROUP BY e.EmployeeID, e.FirstName, e.LastName
+        ORDER BY territories DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT
+            (SELECT count(*) FROM employee_territories) AS assignment_rows,
+            (SELECT sum(territories) FROM (
+                SELECT count(*) AS territories
+                FROM employees AS e
+                JOIN employee_territories AS et ON et.EmployeeID = e.EmployeeID
+                GROUP BY e.EmployeeID
+            )) AS sum_of_counts
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT t.TerritoryID, t.TerritoryDescription
+        FROM territories AS t
+        WHERE NOT EXISTS (
+            SELECT 1
+            FROM employee_territories AS et
+            WHERE et.TerritoryID = t.TerritoryID
+        )
+        ORDER BY t.TerritoryDescription
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Note**
+
+    Each employee's territory count adds up to 49, the number of rows in employee_territories, so the join dropped no assignments. NOT EXISTS returns the same four uncovered territories as the LEFT JOIN method.
+    """)
     return
 
 

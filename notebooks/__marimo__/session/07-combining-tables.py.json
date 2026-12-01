@@ -358,8 +358,93 @@
     },
     {
       "id": "LcUu",
-      "code_hash": null,
-      "outputs": [],
+      "code_hash": "ae9d7109fd12d58ba0bd789e4c63b11f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='LcUu-0' random-id='721bc9ae-8484-7e78-a6ef-2dbee51d268c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;78759&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Austin&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;72716&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Bentonville&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;29202&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Columbia&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;75234&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Dallas&#92;&quot;}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "XIpn",
+      "code_hash": "a1c8838d3f5bce2c8f07396be11bfcf3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Notes</strong></span>\n<span class=\"paragraph\">The query starts from every territory and uses a LEFT JOIN to attach the employees who cover it. A territory that nobody covers still appears, with NULL in the columns from employee_territories. WHERE et.EmployeeID IS NULL keeps only those rows. The result is four territories with no employee: Columbia, Bentonville, Dallas and Austin.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "IXMq",
+      "code_hash": "a90c229de86d55cd5d530b80cd87694e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Going Further</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LICI",
+      "code_hash": "93f47958bfa67c019329fa955124a9d9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='LICI-0' random-id='52d67b31-7599-8e2e-00a0-16556e3c8ade'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;EmployeeID&#92;&quot;:7,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Robert&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;King&#92;&quot;,&#92;&quot;territories&#92;&quot;:10},{&#92;&quot;EmployeeID&#92;&quot;:5,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Steven&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Buchanan&#92;&quot;,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:9,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Anne&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Dodsworth&#92;&quot;,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:2,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Andrew&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Fuller&#92;&quot;,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:6,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Michael&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Suyama&#92;&quot;,&#92;&quot;territories&#92;&quot;:5},{&#92;&quot;EmployeeID&#92;&quot;:3,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Janet&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Leverling&#92;&quot;,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:8,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Laura&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Callahan&#92;&quot;,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:4,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Peacock&#92;&quot;,&#92;&quot;territories&#92;&quot;:3},{&#92;&quot;EmployeeID&#92;&quot;:1,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Nancy&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Davolio&#92;&quot;,&#92;&quot;territories&#92;&quot;:2}]&quot;' data-total-rows='9' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;EmployeeID&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;FirstName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;LastName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;territories&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WNyo",
+      "code_hash": "0fc12165d10ec4bb953baa5de2c43980",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='WNyo-0' random-id='0ce58b1a-d4ac-f41f-22ab-da3e42c33a0d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;assignment_rows&#92;&quot;:49,&#92;&quot;sum_of_counts&#92;&quot;:&#92;&quot;49&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;assignment_rows&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;sum_of_counts&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UBBD",
+      "code_hash": "4518f0dc39dce825726eec05536f994e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='UBBD-0' random-id='6993072c-9c09-c866-0787-9c81fa1f7738'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;78759&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Austin&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;72716&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Bentonville&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;29202&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Columbia&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;75234&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Dallas&#92;&quot;}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vijr",
+      "code_hash": "b51210f01c17bb5ffaf145b21897f206",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Note</strong></span>\n<span class=\"paragraph\">Each employee's territory count adds up to 49, the number of rows in employee_territories, so the join dropped no assignments. NOT EXISTS returns the same four uncovered territories as the LEFT JOIN method.</span></span>"
+          }
+        }
+      ],
       "console": []
     },
     {
