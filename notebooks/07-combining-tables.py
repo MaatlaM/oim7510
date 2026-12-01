@@ -511,6 +511,95 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT ShipCountry, sum(Freight) AS total_freight
+        FROM orders
+        GROUP BY ShipCountry
+        ORDER BY total_freight DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT count(*) AS countries, sum(total_freight) AS all_freight
+        FROM (
+            SELECT ShipCountry, sum(Freight) AS total_freight
+            FROM orders
+            GROUP BY ShipCountry
+        )
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Notes**
+
+    The orders table has one row per order, and each row holds that order's freight. Summing Freight by ShipCountry in orders therefore counts every order's freight exactly once.
+
+    If we joined order_details first, each order would appear once for each of its lines. An order with 3 lines and $50 freight would contribute $150 instead of $50, and the totals would be too large.
+
+    To check the result, the 21 country totals add up to 4,047,470.50, which is exactly the total freight in orders. So no order was counted twice or left out.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT o.OrderID, o.Freight, l.lines
+        FROM orders AS o
+        JOIN (
+            SELECT OrderID, count(*) AS lines
+            FROM order_details
+            GROUP BY OrderID
+        ) AS l ON l.OrderID = o.OrderID
+        ORDER BY l.lines DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT count(*) AS orders,
+               sum(o.Freight) AS freight,
+               sum(l.lines) AS lines
+        FROM orders AS o
+        JOIN (
+            SELECT OrderID, count(*) AS lines
+            FROM order_details
+            GROUP BY OrderID
+        ) AS l ON l.OrderID = o.OrderID
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Notes**
+
+    To get one row per order with its freight and number of lines, I first counted the lines of each order in order_details, which gives one row per order. I then joined those counts to orders. Both sides now have exactly one row per order, so the join pairs each order with its count and repeats nothing. An order with 3 lines appears once, with lines = 3 and its freight counted once.
+
+    Three numbers confirm this. The result has 16,282 rows, the same as orders, so no order was dropped. Its freight adds up to 4,047,470.50, the total in orders, so no freight was repeated. Its lines add up to 609,283, the number of rows in order_details, so every line was counted.
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
