@@ -623,6 +623,201 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    **Revenue by Category (USA)**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT table_name, column_name, data_type
+        FROM information_schema.columns
+        WHERE table_name IN ('products', 'categories')
+        ORDER BY table_name, ordinal_position
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT c.CategoryName,
+               round(sum(d.UnitPrice * d.Quantity * (1 - d.Discount)), 2) AS revenue
+        FROM order_details AS d
+        JOIN orders     AS o ON o.OrderID    = d.OrderID
+        JOIN products   AS p ON p.ProductID  = d.ProductID
+        JOIN categories AS c ON c.CategoryID = p.CategoryID
+        WHERE o.ShipCountry = 'USA'
+        GROUP BY c.CategoryName
+        ORDER BY revenue DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT
+            (SELECT sum(d.UnitPrice * d.Quantity * (1 - d.Discount))
+             FROM order_details AS d
+             JOIN orders AS o ON o.OrderID = d.OrderID
+             WHERE o.ShipCountry = 'USA') AS usa_revenue,
+            (SELECT sum(revenue) FROM (
+                SELECT c.CategoryName,
+                       sum(d.UnitPrice * d.Quantity * (1 - d.Discount)) AS revenue
+                FROM order_details AS d
+                JOIN orders     AS o ON o.OrderID    = d.OrderID
+                JOIN products   AS p ON p.ProductID  = d.ProductID
+                JOIN categories AS c ON c.CategoryID = p.CategoryID
+                WHERE o.ShipCountry = 'USA'
+                GROUP BY c.CategoryName
+            )) AS sum_of_categories
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Notes**
+
+    To get revenue by category for the USA, I needed four tables: order_details for each line's price, quantity and discount, orders for the ship country, products to link each line to a category, and categories for the category name. I used d.UnitPrice from order_details, the price actually charged, not the list price in products.
+
+    Each line matches one order, one product and one category, so the joins don't repeat any line, and each line's revenue is counted once. Beverages is the largest category, with 13,375,938.98.
+
+    To check the result, the eight category totals add up to 63,856,337.63, the same as USA revenue computed from orders and order_details alone. So the joins to products and categories neither dropped nor duplicated any line. The two numbers differ only after the cents, because of rounding.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Years in Data**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT year(OrderDate) AS year,
+               min(OrderDate) AS first_order,
+               max(OrderDate) AS last_order,
+               count(*) AS orders
+        FROM orders
+        GROUP BY year
+        ORDER BY year
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Revenue by category and year (USA)**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT c.CategoryName,
+               year(o.OrderDate) AS year,
+               round(sum(d.UnitPrice * d.Quantity * (1 - d.Discount)), 2) AS revenue
+        FROM order_details AS d
+        JOIN orders     AS o ON o.OrderID    = d.OrderID
+        JOIN products   AS p ON p.ProductID  = d.ProductID
+        JOIN categories AS c ON c.CategoryID = p.CategoryID
+        WHERE o.ShipCountry = 'USA'
+        GROUP BY c.CategoryName, year
+        ORDER BY c.CategoryName, year
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Growth between two full years**
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT year(OrderDate) AS year,
+               count(DISTINCT month(OrderDate)) AS months_with_orders
+        FROM orders
+        GROUP BY year
+        ORDER BY year
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT c.CategoryName,
+               sum(CASE WHEN year(o.OrderDate) = 2013
+                        THEN d.UnitPrice * d.Quantity * (1 - d.Discount) END) AS rev_2013,
+               sum(CASE WHEN year(o.OrderDate) = 2022
+                        THEN d.UnitPrice * d.Quantity * (1 - d.Discount) END) AS rev_2022,
+               round(100 * (rev_2022 - rev_2013) / rev_2013, 1) AS growth_pct,
+               round(rev_2022 - rev_2013, 2) AS growth_dollars
+        FROM order_details AS d
+        JOIN orders     AS o ON o.OrderID    = d.OrderID
+        JOIN products   AS p ON p.ProductID  = d.ProductID
+        JOIN categories AS c ON c.CategoryID = p.CategoryID
+        WHERE o.ShipCountry = 'USA'
+        GROUP BY c.CategoryName
+        ORDER BY growth_pct DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask, northwind_database):
+    ask(northwind_database, """
+        SELECT year(o.OrderDate) AS year,
+               round(sum(d.UnitPrice * d.Quantity * (1 - d.Discount)), 2) AS revenue
+        FROM order_details AS d
+        JOIN orders     AS o ON o.OrderID    = d.OrderID
+        JOIN products   AS p ON p.ProductID  = d.ProductID
+        JOIN categories AS c ON c.CategoryID = p.CategoryID
+        WHERE o.ShipCountry = 'USA' AND c.CategoryName = 'Confections'
+        GROUP BY year
+        ORDER BY year
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Notes**
+
+    I compared USA revenue by category between 2013 and 2022, the first and last full years in the data. 2012 starts in July and has orders in only 6 months, and 2023 ends in October with only 10 months, while 2013–2022 each have orders in all 12 months. Confections grew the most, by 13.7% (+105,107.65), and it leads in both percentage and dollar growth. Produce is second by percentage, while Condiments is second in dollars.
+
+    The year-by-year figures show this growth was not steady. Confections fell to 688,306 in 2019, below its 2013 level, then peaked at 957,633 in 2020, and it has declined each year since. The 13.7% reflects the two years compared rather than a consistent trend. Beverages shows the same issue in the other direction: its +0.8% hides a rise to about 1.38 million in 2020–2021.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     # 5. After Class: The Same Joins on a Server
 
     So far every database we have used is a file on your computer. Most companies keep theirs on a server, and you connect to it over the network. Babson runs one with **AdventureWorks**, a bicycle company's sales database, on Microsoft SQL Server. The version of SQL that SQL Server uses is called **T-SQL**. It differs from DuckDB's in small ways: tables are inside schemas, as in `Sales.SalesOrderHeader`, and you write `TOP 5` after `SELECT` where DuckDB writes `LIMIT 5` at the end.

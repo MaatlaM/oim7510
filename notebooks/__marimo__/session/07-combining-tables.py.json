@@ -682,6 +682,201 @@
       "console": []
     },
     {
+      "id": "lgrI",
+      "code_hash": "7d9131f5b5b19bd541c7b686a3d7b994",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Revenue by Category (USA)</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "XlDc",
+      "code_hash": "5938efeaff08b706bd5d848e5d3d4c48",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='XlDc-0' random-id='26252b25-8c72-8af3-797f-ed8bf5058fa7'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;CategoryID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;CategoryName&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;Description&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;Picture&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;BLOB&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;ProductID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;ProductName&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;SupplierID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;CategoryID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;QuantityPerUnit&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;UnitPrice&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;DECIMAL(12,4)&#92;&quot;}]&quot;' data-total-rows='14' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;column_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;data_type&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yxAQ",
+      "code_hash": "fe4e2c63ce23eaabee95f285eab350fb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='yxAQ-0' random-id='63790831-284a-0664-6a83-ff66d26646a4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;revenue&#92;&quot;:13375938.98},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9335182.63},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9204395.63},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;revenue&#92;&quot;:8247657.94},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Condiments&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7840478.63},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Seafood&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7075991.92},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Produce&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4665531.58},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Grains/Cereals&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4111160.32}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qcsh",
+      "code_hash": "f5984ba607e1a96486ab42f7bb8f49fc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='qcsh-0' random-id='6c61d274-9a63-349c-b801-0f25f12a7549'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;usa_revenue&#92;&quot;:63856337.63050008,&#92;&quot;sum_of_categories&#92;&quot;:63856337.630499996}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;usa_revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;sum_of_categories&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TBqn",
+      "code_hash": "509e303dc511740195d0508d200360a0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Notes</strong></span>\n<span class=\"paragraph\">To get revenue by category for the USA, I needed four tables: order_details for each line's price, quantity and discount, orders for the ship country, products to link each line to a category, and categories for the category name. I used d.UnitPrice from order_details, the price actually charged, not the list price in products.</span>\n<span class=\"paragraph\">Each line matches one order, one product and one category, so the joins don't repeat any line, and each line's revenue is counted once. Beverages is the largest category, with 13,375,938.98.</span>\n<span class=\"paragraph\">To check the result, the eight category totals add up to 63,856,337.63, the same as USA revenue computed from orders and order_details alone. So the joins to products and categories neither dropped nor duplicated any line. The two numbers differ only after the cents, because of rounding.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RrMb",
+      "code_hash": "a90c229de86d55cd5d530b80cd87694e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Going Further</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "sXTJ",
+      "code_hash": "73b6435782f1eee3cd9bb61a6b9cc20d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Years in Data</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YPoO",
+      "code_hash": "216755145fb740b2903a51c2ac5743f3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='YPoO-0' random-id='a4a95e05-b3b2-186b-9199-7b6ef778f30a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;year&#92;&quot;:2012,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2012-07-10 15:40:46&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2012-12-31 23:19:29&#92;&quot;,&#92;&quot;orders&#92;&quot;:654},{&#92;&quot;year&#92;&quot;:2013,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2013-01-01 09:01:34&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2013-12-30 17:42:17&#92;&quot;,&#92;&quot;orders&#92;&quot;:1351},{&#92;&quot;year&#92;&quot;:2014,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2014-01-01 00:20:14&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2014-12-31 19:26:07&#92;&quot;,&#92;&quot;orders&#92;&quot;:1351},{&#92;&quot;year&#92;&quot;:2015,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2015-01-01 06:31:01&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2015-12-31 17:57:31&#92;&quot;,&#92;&quot;orders&#92;&quot;:1449},{&#92;&quot;year&#92;&quot;:2016,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2016-01-01 12:09:27&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2016-12-31 11:58:22&#92;&quot;,&#92;&quot;orders&#92;&quot;:1506},{&#92;&quot;year&#92;&quot;:2017,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2017-01-01 00:00:00&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2017-12-31 05:45:48&#92;&quot;,&#92;&quot;orders&#92;&quot;:1780},{&#92;&quot;year&#92;&quot;:2018,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2018-01-01 00:00:00&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2018-12-31 14:33:08&#92;&quot;,&#92;&quot;orders&#92;&quot;:1549},{&#92;&quot;year&#92;&quot;:2019,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2019-01-01 05:21:47&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2019-12-31 18:54:51&#92;&quot;,&#92;&quot;orders&#92;&quot;:1362},{&#92;&quot;year&#92;&quot;:2020,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2020-01-01 02:26:22&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2020-12-31 23:13:51&#92;&quot;,&#92;&quot;orders&#92;&quot;:1376},{&#92;&quot;year&#92;&quot;:2021,&#92;&quot;first_order&#92;&quot;:&#92;&quot;2021-01-01 01:37:43&#92;&quot;,&#92;&quot;last_order&#92;&quot;:&#92;&quot;2021-12-31 21:12:46&#92;&quot;,&#92;&quot;orders&#92;&quot;:1420}]&quot;' data-total-rows='12' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;year&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;first_order&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;last_order&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UoYJ",
+      "code_hash": "6d575c26f93cddab6c7c2be7b123d43c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Revenue by category and year (USA)</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nIjy",
+      "code_hash": "c59fa99c0ef2e72f9eacf911b69f124f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nIjy-0' random-id='48797d89-cff8-a3df-209f-665e01848106'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2012,&#92;&quot;revenue&#92;&quot;:590434.75},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2013,&#92;&quot;revenue&#92;&quot;:1178527.25},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2014,&#92;&quot;revenue&#92;&quot;:1051680.75},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2015,&#92;&quot;revenue&#92;&quot;:1215729.25},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2016,&#92;&quot;revenue&#92;&quot;:1208853.95},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2017,&#92;&quot;revenue&#92;&quot;:1068470.52},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2018,&#92;&quot;revenue&#92;&quot;:1036805.5},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2019,&#92;&quot;revenue&#92;&quot;:1047249.25},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2020,&#92;&quot;revenue&#92;&quot;:1372555.75},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;year&#92;&quot;:2021,&#92;&quot;revenue&#92;&quot;:1382511.5}]&quot;' data-total-rows='96' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;year&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZbZF",
+      "code_hash": "e869982e1ba3b14fc5d41d4fcbed739a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Growth between two full years</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TDJu",
+      "code_hash": "ee078b01f04d0db6eead2770ea75132f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='TDJu-0' random-id='55e069bc-9bd0-35fc-224c-4745ce103064'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;year&#92;&quot;:2012,&#92;&quot;months_with_orders&#92;&quot;:6},{&#92;&quot;year&#92;&quot;:2013,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2014,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2015,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2016,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2017,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2018,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2019,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2020,&#92;&quot;months_with_orders&#92;&quot;:12},{&#92;&quot;year&#92;&quot;:2021,&#92;&quot;months_with_orders&#92;&quot;:12}]&quot;' data-total-rows='12' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;year&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;months_with_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ULrL",
+      "code_hash": "26cfd1651233e58de8181148a32c181d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ULrL-0' random-id='4b824ee0-3e38-3ec2-385d-25de3da9b49d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:769799.53,&#92;&quot;rev_2022&#92;&quot;:874907.18,&#92;&quot;growth_pct&#92;&quot;:13.7,&#92;&quot;growth_dollars&#92;&quot;:105107.65},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Produce&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:402571.9,&#92;&quot;rev_2022&#92;&quot;:434202.05000000005,&#92;&quot;growth_pct&#92;&quot;:7.9,&#92;&quot;growth_dollars&#92;&quot;:31630.15},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Condiments&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:693753.7000000001,&#92;&quot;rev_2022&#92;&quot;:730296.2000000001,&#92;&quot;growth_pct&#92;&quot;:5.3,&#92;&quot;growth_dollars&#92;&quot;:36542.5},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:719782.2999999999,&#92;&quot;rev_2022&#92;&quot;:749012.3999999999,&#92;&quot;growth_pct&#92;&quot;:4.1,&#92;&quot;growth_dollars&#92;&quot;:29230.1},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Grains/Cereals&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:374397.0,&#92;&quot;rev_2022&#92;&quot;:384001.25,&#92;&quot;growth_pct&#92;&quot;:2.6,&#92;&quot;growth_dollars&#92;&quot;:9604.25},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:854926.02,&#92;&quot;rev_2022&#92;&quot;:872467.8999999999,&#92;&quot;growth_pct&#92;&quot;:2.1,&#92;&quot;growth_dollars&#92;&quot;:17541.88},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Seafood&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:617200.8,&#92;&quot;rev_2022&#92;&quot;:627405.4,&#92;&quot;growth_pct&#92;&quot;:1.7,&#92;&quot;growth_dollars&#92;&quot;:10204.6},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;rev_2013&#92;&quot;:1178527.25,&#92;&quot;rev_2022&#92;&quot;:1188163.5,&#92;&quot;growth_pct&#92;&quot;:0.8,&#92;&quot;growth_dollars&#92;&quot;:9636.25}]&quot;' data-total-rows='8' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;rev_2013&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;rev_2022&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;growth_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;growth_dollars&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ueBB",
+      "code_hash": "f02558a7e2855537d2d7f7bcb3a98ff7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ueBB-0' random-id='9550a7b3-d161-5f1c-f778-7d683d723286'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;year&#92;&quot;:2012,&#92;&quot;revenue&#92;&quot;:425873.89},{&#92;&quot;year&#92;&quot;:2013,&#92;&quot;revenue&#92;&quot;:769799.53},{&#92;&quot;year&#92;&quot;:2014,&#92;&quot;revenue&#92;&quot;:734127.43},{&#92;&quot;year&#92;&quot;:2015,&#92;&quot;revenue&#92;&quot;:869863.0},{&#92;&quot;year&#92;&quot;:2016,&#92;&quot;revenue&#92;&quot;:888870.36},{&#92;&quot;year&#92;&quot;:2017,&#92;&quot;revenue&#92;&quot;:832270.63},{&#92;&quot;year&#92;&quot;:2018,&#92;&quot;revenue&#92;&quot;:711506.83},{&#92;&quot;year&#92;&quot;:2019,&#92;&quot;revenue&#92;&quot;:688305.93},{&#92;&quot;year&#92;&quot;:2020,&#92;&quot;revenue&#92;&quot;:957633.16},{&#92;&quot;year&#92;&quot;:2021,&#92;&quot;revenue&#92;&quot;:903828.99}]&quot;' data-total-rows='12' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;year&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "JeXx",
+      "code_hash": "8a36b5daa8c88b1c712e8681ac35cc22",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Notes</strong></span>\n<span class=\"paragraph\">I compared USA revenue by category between 2013 and 2022, the first and last full years in the data. 2012 starts in July and has orders in only 6 months, and 2023 ends in October with only 10 months, while 2013\u20132022 each have orders in all 12 months. Confections grew the most, by 13.7% (+105,107.65), and it leads in both percentage and dollar growth. Produce is second by percentage, while Condiments is second in dollars.</span>\n<span class=\"paragraph\">The year-by-year figures show this growth was not steady. Confections fell to 688,306 in 2019, below its 2013 level, then peaked at 957,633 in 2020, and it has declined each year since. The 13.7% reflects the two years compared rather than a consistent trend. Beverages shows the same issue in the other direction: its +0.8% hides a rise to about 1.38 million in 2020\u20132021.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "dNNg",
       "code_hash": "1d9ee8fa29085c2175feb3e8ffb11f24",
       "outputs": [
