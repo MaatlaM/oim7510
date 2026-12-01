@@ -669,6 +669,19 @@
       "console": []
     },
     {
+      "id": "Uzsa",
+      "code_hash": "d4819d37441082459192fa1d53c1eab0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Uzsa-0' random-id='35859d52-6b0c-74dd-937f-9592bbed6b54'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;rows_that_differ&#92;&quot;:0}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;rows_that_differ&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "SdmI",
       "code_hash": "9515b9e216d9b7f586517edd61034cda",
       "outputs": [
@@ -702,6 +715,84 @@
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol>\n<li>How many different countries did Northwind ship orders to? Use the column <code>ShipCountry</code>. <em>Check yourself: 21.</em></li>\n<li>For each country, the number of orders and the total of <code>Freight</code>, the most freight first. <em>Check yourself: USA with 2,328 orders and 573,251 in freight, then Germany with 2,193 and 537,189.75, then France with 1,778 and 442,055.75.</em></li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Rank the countries by freight per order instead, and see which countries move.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gWhI",
+      "code_hash": "362957cb5ed484c9d4db1813db2f71a3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='gWhI-0' random-id='1ef556ae-937e-5083-168b-0ed0b0de371a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;countries&#92;&quot;:21,&#92;&quot;orders_without_country&#92;&quot;:0}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;countries&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;orders_without_country&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gfUB",
+      "code_hash": "8c5b085ce75f5fcdc4b72ae1211f5018",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='gfUB-0' random-id='caa52353-f627-7a60-5b2b-d86500e92aad'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;USA&#92;&quot;,&#92;&quot;orders&#92;&quot;:2328,&#92;&quot;freight&#92;&quot;:&#92;&quot;573251.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Germany&#92;&quot;,&#92;&quot;orders&#92;&quot;:2193,&#92;&quot;freight&#92;&quot;:&#92;&quot;537189.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;France&#92;&quot;,&#92;&quot;orders&#92;&quot;:1778,&#92;&quot;freight&#92;&quot;:&#92;&quot;442055.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Brazil&#92;&quot;,&#92;&quot;orders&#92;&quot;:1683,&#92;&quot;freight&#92;&quot;:&#92;&quot;418464.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;UK&#92;&quot;,&#92;&quot;orders&#92;&quot;:1280,&#92;&quot;freight&#92;&quot;:&#92;&quot;326250.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Mexico&#92;&quot;,&#92;&quot;orders&#92;&quot;:899,&#92;&quot;freight&#92;&quot;:&#92;&quot;228138.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Venezuela&#92;&quot;,&#92;&quot;orders&#92;&quot;:707,&#92;&quot;freight&#92;&quot;:&#92;&quot;174448.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Spain&#92;&quot;,&#92;&quot;orders&#92;&quot;:691,&#92;&quot;freight&#92;&quot;:&#92;&quot;172833.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Argentina&#92;&quot;,&#92;&quot;orders&#92;&quot;:535,&#92;&quot;freight&#92;&quot;:&#92;&quot;140088.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Canada&#92;&quot;,&#92;&quot;orders&#92;&quot;:547,&#92;&quot;freight&#92;&quot;:&#92;&quot;132277.0000&#92;&quot;}]&quot;' data-total-rows='21' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;ShipCountry&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SxLA",
+      "code_hash": "a90c229de86d55cd5d530b80cd87694e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Going Further</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pPfq",
+      "code_hash": "f85ec84530a6b4f95bd76e7f82f5539d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='pPfq-0' random-id='17cbedc2-ea68-9b4e-fc43-d9f19ddb19d9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Argentina&#92;&quot;,&#92;&quot;orders&#92;&quot;:535,&#92;&quot;freight_per_order&#92;&quot;:261.85,&#92;&quot;rank_total_freight&#92;&quot;:9,&#92;&quot;rank_per_order&#92;&quot;:1},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Denmark&#92;&quot;,&#92;&quot;orders&#92;&quot;:352,&#92;&quot;freight_per_order&#92;&quot;:258.4,&#92;&quot;rank_total_freight&#92;&quot;:16,&#92;&quot;rank_per_order&#92;&quot;:2},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Portugal&#92;&quot;,&#92;&quot;orders&#92;&quot;:357,&#92;&quot;freight_per_order&#92;&quot;:257.39,&#92;&quot;rank_total_freight&#92;&quot;:15,&#92;&quot;rank_per_order&#92;&quot;:3},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;UK&#92;&quot;,&#92;&quot;orders&#92;&quot;:1280,&#92;&quot;freight_per_order&#92;&quot;:254.88,&#92;&quot;rank_total_freight&#92;&quot;:5,&#92;&quot;rank_per_order&#92;&quot;:4},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Mexico&#92;&quot;,&#92;&quot;orders&#92;&quot;:899,&#92;&quot;freight_per_order&#92;&quot;:253.77,&#92;&quot;rank_total_freight&#92;&quot;:6,&#92;&quot;rank_per_order&#92;&quot;:5},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Poland&#92;&quot;,&#92;&quot;orders&#92;&quot;:213,&#92;&quot;freight_per_order&#92;&quot;:251.97,&#92;&quot;rank_total_freight&#92;&quot;:19,&#92;&quot;rank_per_order&#92;&quot;:6},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Norway&#92;&quot;,&#92;&quot;orders&#92;&quot;:164,&#92;&quot;freight_per_order&#92;&quot;:251.76,&#92;&quot;rank_total_freight&#92;&quot;:20,&#92;&quot;rank_per_order&#92;&quot;:7},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Switzerland&#92;&quot;,&#92;&quot;orders&#92;&quot;:367,&#92;&quot;freight_per_order&#92;&quot;:250.69,&#92;&quot;rank_total_freight&#92;&quot;:14,&#92;&quot;rank_per_order&#92;&quot;:8},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Spain&#92;&quot;,&#92;&quot;orders&#92;&quot;:691,&#92;&quot;freight_per_order&#92;&quot;:250.12,&#92;&quot;rank_total_freight&#92;&quot;:8,&#92;&quot;rank_per_order&#92;&quot;:9},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Brazil&#92;&quot;,&#92;&quot;orders&#92;&quot;:1683,&#92;&quot;freight_per_order&#92;&quot;:248.64,&#92;&quot;rank_total_freight&#92;&quot;:4,&#92;&quot;rank_per_order&#92;&quot;:10}]&quot;' data-total-rows='21' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;ShipCountry&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;freight_per_order&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;rank_total_freight&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;rank_per_order&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Qfxt",
+      "code_hash": "3bd3cd00fea114be3dba9cee5a1c7301",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Qfxt-0' random-id='e728b48b-3e8c-5a41-36d9-9759a1e0f3b6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders_without_freight&#92;&quot;:0}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders_without_freight&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WBiY",
+      "code_hash": "26890bea2a6eeb14e96c1b142a93f956",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Question:</strong> </span>\n<span class=\"paragraph\">Which countries rank highest by freight per order, and how does that differ from ranking by total freight?</span>\n<span class=\"paragraph\"><strong>Method:</strong> </span>\n<span class=\"paragraph\">For each ShipCountry, the query divides total Freight by the number of orders, and rank() numbers the countries by total freight and by freight per order.</span>\n<span class=\"paragraph\"><strong>Answer:</strong> </span>\n<span class=\"paragraph\">Almost every country moves. The high-volume countries fall: USA from 1st to 13th, Germany from 2nd to 16th, France from 3rd to 11th. Smaller markets rise: Argentina from 9th to 1st, Denmark from 16th to 2nd, Norway from 20th to 7th. But freight per order ranges only from $234 (Ireland) to $262 (Argentina), so the ranking turns differences of a few dollars into gaps of 10 or more places. Total freight is driven mainly by order count. Per-order cost is similar everywhere, so it would be a weak basis for treating one country's shipping differently from another's. Countries with few orders, such as Norway (164) and Poland (213), also have the least stable averages.</span>\n<span class=\"paragraph\"><strong>Check:</strong> </span>\n<span class=\"paragraph\">The order counts add up to 16,282, and orders_without_freight is [0], so no order is missing a freight value and the per-order figures cover every order.</span></span>"
           }
         }
       ],

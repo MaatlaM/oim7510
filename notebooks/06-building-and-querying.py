@@ -748,6 +748,26 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask):
+    ask("""
+        SELECT count(*) AS rows_that_differ FROM (
+            (SELECT * FROM high_bill_towns_by_county
+             EXCEPT
+             SELECT county, count(*) AS towns FROM towns
+             WHERE average_single_family_bill_dollars > 10000
+             GROUP BY county)
+            UNION ALL
+            (SELECT county, count(*) AS towns FROM towns
+             WHERE average_single_family_bill_dollars > 10000
+             GROUP BY county
+             EXCEPT
+             SELECT * FROM high_bill_towns_by_county)
+        )
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
@@ -770,7 +790,7 @@ def _(ask, mo, requests):
         _path.write_bytes(_reply.content)
     orders_file = _path.as_posix()
     ask(f"SELECT count(*) AS orders FROM '{orders_file}'")
-    return
+    return (orders_file,)
 
 
 @app.cell(hide_code=True)
@@ -780,6 +800,80 @@ def _(mo):
     2. For each country, the number of orders and the total of `Freight`, the most freight first. *Check yourself: USA with 2,328 orders and 573,251 in freight, then Germany with 2,193 and 537,189.75, then France with 1,778 and 442,055.75.*
 
     **Going further.** Rank the countries by freight per order instead, and see which countries move.
+    """)
+    return
+
+
+@app.cell
+def _(ask, orders_file):
+    ask(f"""
+        SELECT count(DISTINCT ShipCountry) AS countries,
+               count(*) - count(ShipCountry) AS orders_without_country
+        FROM '{orders_file}'
+    """)
+    return
+
+
+@app.cell
+def _(ask, orders_file):
+    ask(f"""
+        SELECT ShipCountry,
+               count(*) AS orders,
+               sum(Freight) AS freight
+        FROM '{orders_file}'
+        GROUP BY ShipCountry
+        ORDER BY freight DESC
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+    """)
+    return
+
+
+@app.cell
+def _(ask, orders_file):
+    ask(f"""
+        SELECT ShipCountry,
+               count(*) AS orders,
+               round(sum(Freight) / count(*), 2) AS freight_per_order,
+               rank() OVER (ORDER BY sum(Freight) DESC) AS rank_total_freight,
+               rank() OVER (ORDER BY sum(Freight) / count(*) DESC) AS rank_per_order
+        FROM '{orders_file}'
+        GROUP BY ShipCountry
+        ORDER BY rank_per_order
+    """)
+    return
+
+
+@app.cell
+def _(ask, orders_file):
+    ask(f"SELECT count(*) - count(Freight) AS orders_without_freight FROM '{orders_file}'")
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Question:**
+
+    Which countries rank highest by freight per order, and how does that differ from ranking by total freight?
+
+    **Method:**
+
+    For each ShipCountry, the query divides total Freight by the number of orders, and rank() numbers the countries by total freight and by freight per order.
+
+    **Answer:**
+
+    Almost every country moves. The high-volume countries fall: USA from 1st to 13th, Germany from 2nd to 16th, France from 3rd to 11th. Smaller markets rise: Argentina from 9th to 1st, Denmark from 16th to 2nd, Norway from 20th to 7th. But freight per order ranges only from $234 (Ireland) to $262 (Argentina), so the ranking turns differences of a few dollars into gaps of 10 or more places. Total freight is driven mainly by order count. Per-order cost is similar everywhere, so it would be a weak basis for treating one country's shipping differently from another's. Countries with few orders, such as Norway (164) and Poland (213), also have the least stable averages.
+
+    **Check:**
+
+    The order counts add up to 16,282, and orders_without_freight is [0], so no order is missing a freight value and the per-order figures cover every order.
     """)
     return
 
