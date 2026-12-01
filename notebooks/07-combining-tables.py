@@ -15,7 +15,7 @@
 
 import marimo
 
-__generated_with = "0.25.1"
+__generated_with = "0.24.2"
 app = marimo.App(width="medium", sql_output="polars")
 
 
@@ -216,6 +216,54 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask, towns_database):
+    ask(towns_database, """
+        SELECT t.name, t.county, t.population, c.population AS county_population
+        FROM towns AS t
+        JOIN counties AS c ON t.county = c.name
+        ORDER BY t.population DESC
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The join returns one row for each matching row, and each town’s county name matches exactly one row in `counties` because every town has a corresponding county and county names are unique. The result contains 351 rows and 351 unique town names, confirming that no town was duplicated or dropped during the join. Therefore, the result retains one row per town, the grain of the `towns` table, giving us 351 rows.
+
+
+    Nantucket County contains only one town, Nantucket, and because all Massachusetts residents live within a town or city, Nantucket accounts for the entire county population. This is confirmed by the town and county populations both being 14,670, meaning Nantucket represents 100.0% of its county's population.
+    """)
+    return
+
+
+@app.cell
+def _(ask, towns_database):
+    ask(towns_database, """
+    SELECT
+        t.name,
+        t.county,
+        t.population,
+        c.population AS county_population,
+        round((t.population / c.population) * 100, 1) AS share_pct
+    FROM towns AS t
+    JOIN counties AS c
+        ON t.county = c.name
+    ORDER BY share_pct DESC
+    LIMIT 5
+    """)
+    return
+
+
+@app.cell
+def _(ask, towns_database):
+    ask(towns_database, """
+        SELECT count(*) FROM towns WHERE county = 'Nantucket'
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
@@ -274,6 +322,11 @@ def _(mo):
 
     **Going further.** List the employees with the number of territories each covers, and check that the counts add up to the rows of `employee_territories`. Then find the same four territories with `WHERE NOT EXISTS (...)`.
     """)
+    return
+
+
+@app.cell
+def _():
     return
 
 
@@ -443,7 +496,7 @@ def _(mo, os, pl):
             return pl.DataFrame(_cursor.fetchall(), schema=_columns, orient="row")
 
     ask_server("SELECT TOP 5 SalesOrderID, OrderDate, Freight FROM Sales.SalesOrderHeader ORDER BY SalesOrderID")
-    return (ask_server,)
+    return
 
 
 @app.cell(hide_code=True)
