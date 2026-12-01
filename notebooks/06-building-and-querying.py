@@ -100,7 +100,7 @@ def _(mo, pl, requests):
         town_rows = pl.DataFrame(_records).select(town_columns)
 
     county_rows.shape, town_rows.shape
-    return
+    return (town_rows,)
 
 
 @app.cell(hide_code=True)
@@ -565,6 +565,159 @@ def _(mo):
     3. For each county, the total population of its towns, and the share of those people living in towns with a bill over $10,000. Use `sum()` and a `CASE WHEN` inside it, or two queries. *Check yourself: the totals add up to 7,136,171.*
 
     **Going further.** Answer one question of your own about the towns with `GROUP BY`, and check it in polars on `town_rows`. Or download the TV show database from [Downloads](https://oim7510.github.io/downloads/), keep it out of your repository, and answer the two TV show questions from the topic slides.
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT c.name AS county,
+               t.towns_counted,
+               c.towns AS towns_listed,
+               t.towns_counted = c.towns AS agrees
+        FROM counties AS c
+        LEFT JOIN (
+            SELECT county, count(*) AS towns_counted
+            FROM towns
+            GROUP BY county
+        ) AS t ON t.county = c.name
+        ORDER BY t.towns_counted DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT (SELECT sum(towns_counted)
+                FROM (SELECT county, count(*) AS towns_counted
+                      FROM towns GROUP BY county)) AS sum_of_counts,
+               (SELECT count(*) FROM towns) AS rows_in_towns
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT county,
+               sum(population) AS total_population,
+               sum(CASE WHEN average_single_family_bill_dollars > 10000
+                        THEN population ELSE 0 END) AS high_bill_population,
+               round(100.0 * sum(CASE WHEN average_single_family_bill_dollars > 10000
+                                      THEN population ELSE 0 END)
+                     / sum(population), 1) AS high_bill_share_pct
+        FROM towns
+        GROUP BY county
+        ORDER BY high_bill_share_pct DESC
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT sum(population) AS total_population
+        FROM towns
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+
+    **Question: Which counties have the highest average bill, and does the answer change if you average over residents instead of towns?**
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    going_further_sql = ask("""
+        SELECT county,
+               count(average_single_family_bill_dollars) AS towns_with_bill,
+               avg(average_single_family_bill_dollars) AS avg_bill_per_town,
+               sum(average_single_family_bill_dollars::DOUBLE * population)
+                 / sum(CASE WHEN average_single_family_bill_dollars IS NOT NULL
+                            THEN population END) AS avg_bill_per_resident
+        FROM towns
+        GROUP BY county
+        ORDER BY avg_bill_per_resident DESC
+    """)
+    going_further_sql
+    return (going_further_sql,)
+
+
+@app.cell
+def _(pl, town_rows):
+    _bill = pl.col("average_single_family_bill_dollars")
+    going_further_pl = (
+        town_rows.group_by("county")
+        .agg(
+            _bill.count().alias("towns_with_bill"),
+            _bill.mean().alias("avg_bill_per_town"),
+            ((_bill * pl.col("population")).sum()
+             / pl.col("population").filter(_bill.is_not_null()).sum()
+            ).alias("avg_bill_per_resident"),
+        )
+        .sort("avg_bill_per_resident", descending=True)
+    )
+    going_further_pl
+    return (going_further_pl,)
+
+
+@app.cell
+def _(going_further_pl, going_further_sql, pl):
+    (
+        going_further_sql.join(going_further_pl, on="county", suffix="_pl")
+        .select(
+            "county",
+            (pl.col("towns_with_bill") == pl.col("towns_with_bill_pl")).alias("count_agrees"),
+            (pl.col("avg_bill_per_town") - pl.col("avg_bill_per_town_pl")).abs().alias("per_town_diff"),
+            (pl.col("avg_bill_per_resident") - pl.col("avg_bill_per_resident_pl")).abs().alias("per_resident_diff"),
+        )
+    )
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT county,
+               round(avg(average_single_family_bill_dollars)) AS per_town,
+               rank() OVER (ORDER BY avg(average_single_family_bill_dollars) DESC) AS rank_per_town,
+               round(sum(average_single_family_bill_dollars::DOUBLE * population)
+                     / sum(population)) AS per_resident,
+               rank() OVER (ORDER BY sum(average_single_family_bill_dollars::DOUBLE * population)
+                                     / sum(population) DESC) AS rank_per_resident
+        FROM towns
+        GROUP BY county
+        ORDER BY rank_per_resident
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Question:**
+
+    Which counties have the highest average bill, and does the answer change if you average over residents instead of towns?
+
+    **Method:**
+
+    For each county, the query computes two averages with GROUP BY county. The per-town average is a plain avg(), so every town counts once. The per-resident average weights each town's bill by its population, giving the bill of the town a typical resident lives in. rank() numbers the counties under each measure.
+
+    **Answer:**
+
+    Yes. 11 of the 14 counties change rank. Norfolk and Middlesex swap the top spot: Middlesex has the higher average per town (11,327), and Norfolk has the higher average per resident (11,264). Hampshire rises from 11th to 8th and Suffolk from 9th to 7th, which implies their larger towns have higher bills than their small ones. Barnstable falls from 7th to 10th and Hampden from 12th to last, which implies the opposite. A per-town average counts a town of a few hundred people the same as a city, so "the county's average bill" needs to say which kind it is: per resident for a question about households, per town for a question about municipalities.
+
+    **Check:**
+
+    I computed the same two averages in polars on town_rows. The SQL and polars results agree in all 14 counties (counts equal, differences of 0), and towns_with_bill sums to 351, so no town is missing a bill and neither average skips any rows.
     """)
     return
 

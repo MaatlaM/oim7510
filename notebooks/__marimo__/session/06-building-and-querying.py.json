@@ -142,7 +142,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='22dbe764-81fb-a45c-caea-00ed7cefd7c1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;counties&#92;&quot;:14,&#92;&quot;towns&#92;&quot;:351}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;counties&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='10c08de7-d198-41a2-3f52-542ecff8b789'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;counties&#92;&quot;:14,&#92;&quot;towns&#92;&quot;:351}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;counties&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -155,7 +155,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='e95d3ccf-cd29-cda1-fccb-f9b892d066da'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;population&#92;&quot;:31242,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;population&#92;&quot;:6057,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;population&#92;&quot;:8532,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16814,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;population&#92;&quot;:32931,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16690,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='b742374a-9066-5f7e-6ccd-e977110fd48f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;population&#92;&quot;:31242,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;population&#92;&quot;:6057,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;population&#92;&quot;:8532,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16814,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;population&#92;&quot;:32931,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16690,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -175,7 +175,7 @@
       "console": []
     },
     {
-      "id": "KehS",
+      "id": "nWHF",
       "code_hash": "02ca4663650cf852ded020f3296c8206",
       "outputs": [
         {
@@ -188,20 +188,20 @@
       "console": []
     },
     {
-      "id": "KeyI",
+      "id": "iLit",
       "code_hash": "bf3167c0dce13cee0450979a7ad38b9b",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='KeyI-0' random-id='b8373d27-eeef-42c0-d06a-8e6cc3b82e4a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;fiscal_year&#92;&quot;:2025,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19792},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;fiscal_year&#92;&quot;:2026,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551}]&quot;' data-total-rows='2' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;fiscal_year&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='iLit-0' random-id='655be9e1-f0f8-6b1c-0764-f2ded94ca584'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;fiscal_year&#92;&quot;:2025,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19792},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;fiscal_year&#92;&quot;:2026,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551}]&quot;' data-total-rows='2' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;fiscal_year&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "IDTe",
+      "id": "ZHCJ",
       "code_hash": "89f72202a515421c671af0f79add94bf",
       "outputs": [
         {
@@ -214,7 +214,7 @@
       "console": []
     },
     {
-      "id": "RUeD",
+      "id": "ROlb",
       "code_hash": "dfa2e83a5adfa6c59575786c4cbeddc5",
       "outputs": [
         {
@@ -227,7 +227,7 @@
       "console": []
     },
     {
-      "id": "sPhW",
+      "id": "qnkX",
       "code_hash": "a90c229de86d55cd5d530b80cd87694e",
       "outputs": [
         {
@@ -240,7 +240,7 @@
       "console": []
     },
     {
-      "id": "aWOl",
+      "id": "TqIu",
       "code_hash": "da9e644515e120d06a3c6946a951a22e",
       "outputs": [
         {
@@ -253,33 +253,33 @@
       "console": []
     },
     {
-      "id": "JdMx",
+      "id": "Vxnm",
       "code_hash": "b3d28bb02b42db8bfab2121de596fb5a",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='JdMx-0' random-id='7d478094-6208-108d-4ef9-d3cae42102b1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:9587,&#92;&quot;bill_2026&#92;&quot;:16690,&#92;&quot;growth_dollars&#92;&quot;:7103,&#92;&quot;growth_pct&#92;&quot;:74.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:13971,&#92;&quot;bill_2026&#92;&quot;:20551,&#92;&quot;growth_dollars&#92;&quot;:6580,&#92;&quot;growth_pct&#92;&quot;:47.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Westwood&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10312,&#92;&quot;bill_2026&#92;&quot;:16097,&#92;&quot;growth_dollars&#92;&quot;:5785,&#92;&quot;growth_pct&#92;&quot;:56.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:11483,&#92;&quot;bill_2026&#92;&quot;:16814,&#92;&quot;growth_dollars&#92;&quot;:5331,&#92;&quot;growth_pct&#92;&quot;:46.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:14149,&#92;&quot;bill_2026&#92;&quot;:19088,&#92;&quot;growth_dollars&#92;&quot;:4939,&#92;&quot;growth_pct&#92;&quot;:34.9},{&#92;&quot;town&#92;&quot;:&#92;&quot;Milton&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:8155,&#92;&quot;bill_2026&#92;&quot;:12769,&#92;&quot;growth_dollars&#92;&quot;:4614,&#92;&quot;growth_pct&#92;&quot;:56.6},{&#92;&quot;town&#92;&quot;:&#92;&quot;Sharon&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10148,&#92;&quot;bill_2026&#92;&quot;:14353,&#92;&quot;growth_dollars&#92;&quot;:4205,&#92;&quot;growth_pct&#92;&quot;:41.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Millis&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:6228,&#92;&quot;bill_2026&#92;&quot;:10230,&#92;&quot;growth_dollars&#92;&quot;:4002,&#92;&quot;growth_pct&#92;&quot;:64.3},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:7946,&#92;&quot;bill_2026&#92;&quot;:11718,&#92;&quot;growth_dollars&#92;&quot;:3772,&#92;&quot;growth_pct&#92;&quot;:47.5},{&#92;&quot;town&#92;&quot;:&#92;&quot;Medfield&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10309,&#92;&quot;bill_2026&#92;&quot;:13904,&#92;&quot;growth_dollars&#92;&quot;:3595,&#92;&quot;growth_pct&#92;&quot;:34.9}]&quot;' data-total-rows='27' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;bill_2016&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;bill_2026&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;growth_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;growth_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='Vxnm-0' random-id='5b09a32e-f3c9-21dc-f05e-0eef3cfba6a6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:9587,&#92;&quot;bill_2026&#92;&quot;:16690,&#92;&quot;growth_dollars&#92;&quot;:7103,&#92;&quot;growth_pct&#92;&quot;:74.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:13971,&#92;&quot;bill_2026&#92;&quot;:20551,&#92;&quot;growth_dollars&#92;&quot;:6580,&#92;&quot;growth_pct&#92;&quot;:47.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Westwood&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10312,&#92;&quot;bill_2026&#92;&quot;:16097,&#92;&quot;growth_dollars&#92;&quot;:5785,&#92;&quot;growth_pct&#92;&quot;:56.1},{&#92;&quot;town&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:11483,&#92;&quot;bill_2026&#92;&quot;:16814,&#92;&quot;growth_dollars&#92;&quot;:5331,&#92;&quot;growth_pct&#92;&quot;:46.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:14149,&#92;&quot;bill_2026&#92;&quot;:19088,&#92;&quot;growth_dollars&#92;&quot;:4939,&#92;&quot;growth_pct&#92;&quot;:34.9},{&#92;&quot;town&#92;&quot;:&#92;&quot;Milton&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:8155,&#92;&quot;bill_2026&#92;&quot;:12769,&#92;&quot;growth_dollars&#92;&quot;:4614,&#92;&quot;growth_pct&#92;&quot;:56.6},{&#92;&quot;town&#92;&quot;:&#92;&quot;Sharon&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10148,&#92;&quot;bill_2026&#92;&quot;:14353,&#92;&quot;growth_dollars&#92;&quot;:4205,&#92;&quot;growth_pct&#92;&quot;:41.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Millis&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:6228,&#92;&quot;bill_2026&#92;&quot;:10230,&#92;&quot;growth_dollars&#92;&quot;:4002,&#92;&quot;growth_pct&#92;&quot;:64.3},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:7946,&#92;&quot;bill_2026&#92;&quot;:11718,&#92;&quot;growth_dollars&#92;&quot;:3772,&#92;&quot;growth_pct&#92;&quot;:47.5},{&#92;&quot;town&#92;&quot;:&#92;&quot;Medfield&#92;&quot;,&#92;&quot;bill_2016&#92;&quot;:10309,&#92;&quot;bill_2026&#92;&quot;:13904,&#92;&quot;growth_dollars&#92;&quot;:3595,&#92;&quot;growth_pct&#92;&quot;:34.9}]&quot;' data-total-rows='27' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;bill_2016&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;bill_2026&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;growth_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;growth_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "FMKU",
-      "code_hash": "ebf4d327b07bc95b8d6bd57b228f4d9f",
+      "id": "DnEU",
+      "code_hash": "e2b23f708377604b3d64906e8f48a162",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Which Norfolk town's bill grew most over 10 years?</strong> </span>\n<span class=\"paragraph\">The first cell fetches every Norfolk town's yearly history from the API (one request per town, using its <code>dor_code</code>) and loads it into <code>town_bill_history</code>, which has the same structure as <code>town_bills</code>: one row per town per fiscal year, keyed on <code>(town, fiscal_year)</code>. The second cell joins the table to itself, pairing each town's FY2026 row with its FY2016 row, and ranks towns by the dollar increase. Needham grew the most, from $9,587 to $16,690 (+74.1%). Ranked by percentage growth instead, the order [does / does not] change, because a town with a low starting bill can grow fast in percentage terms without leading in dollars.</span></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Which Norfolk town's bill grew most over 10 years?</strong></span>\n<span class=\"paragraph\">The first cell fetches every Norfolk town's yearly history from the API (one request per town, using its <code>dor_code</code>) and loads it into <code>town_bill_history</code>, which has the same structure as <code>town_bills</code>: one row per town per fiscal year, keyed on <code>(town, fiscal_year)</code>. The second cell joins the table to itself, pairing each town's FY2026 row with its FY2016 row, and ranks towns by the dollar increase. Needham grew the most, from $9,587 to $16,690 (+74.1%). Ranked by percentage growth instead, the order [does / does not] change, because a town with a low starting bill can grow fast in percentage terms without leading in dollars.</span></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "nWHF",
+      "id": "ulZA",
       "code_hash": "b0f36f16b7d5623c0deaf313ce8cb8e7",
       "outputs": [
         {
@@ -292,7 +292,7 @@
       "console": []
     },
     {
-      "id": "iLit",
+      "id": "ecfG",
       "code_hash": "31b661e637bceeb0e383d67fabd83f54",
       "outputs": [
         {
@@ -305,7 +305,7 @@
       "console": []
     },
     {
-      "id": "ZHCJ",
+      "id": "Pvdt",
       "code_hash": "985ad6c044394d96f0dec49777b1136b",
       "outputs": [
         {
@@ -318,20 +318,20 @@
       "console": []
     },
     {
-      "id": "iUcJ",
+      "id": "ZBYS",
       "code_hash": "7f2162a17345fb4db013434f84351d99",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='iUcJ-0' random-id='c82e0bde-ebbe-fc92-9169-32846c212453'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;duplicate name&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: Duplicate key &#92;&#92;&#92;&quot;name: Wellesley&#92;&#92;&#92;&quot; violates primary key constraint.&#92;&quot;},{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;population of zero&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: CHECK constraint failed on table towns with expression CHECK((population &#92;u003e 0))&#92;&quot;},{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;county does not exist&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: Violates foreign key constraint because key &#92;&#92;&#92;&quot;name: Atlantis&#92;&#92;&#92;&quot; does not exist in the referenced table&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;rule broken&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;message&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='ZBYS-0' random-id='6c444f64-0a95-2cc2-df3c-87e6cf8c4c1e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;duplicate name&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: Duplicate key &#92;&#92;&#92;&quot;name: Wellesley&#92;&#92;&#92;&quot; violates primary key constraint.&#92;&quot;},{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;population of zero&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: CHECK constraint failed on table towns with expression CHECK((population &#92;u003e 0))&#92;&quot;},{&#92;&quot;rule broken&#92;&quot;:&#92;&quot;county does not exist&#92;&quot;,&#92;&quot;message&#92;&quot;:&#92;&quot;Constraint Error: Violates foreign key constraint because key &#92;&#92;&#92;&quot;name: Atlantis&#92;&#92;&#92;&quot; does not exist in the referenced table&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;rule broken&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;message&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "edTu",
+      "id": "aLJB",
       "code_hash": "482efc7c1bb1a05acf22d8a61274cd1b",
       "outputs": [
         {
@@ -344,7 +344,7 @@
       "console": []
     },
     {
-      "id": "ROlb",
+      "id": "nHfw",
       "code_hash": "1a7c4018335d6cb069c0c7ca66b973af",
       "outputs": [
         {
@@ -357,20 +357,20 @@
       "console": []
     },
     {
-      "id": "qnkX",
+      "id": "xXTn",
       "code_hash": "e322948be7e2a30bd9bad072b58b2ae9",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='qnkX-0' random-id='52b2dd59-f204-bf32-e226-28d91e262b14'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;population&#92;&quot;:31242,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;population&#92;&quot;:6057,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;population&#92;&quot;:8532,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16814},{&#92;&quot;name&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;population&#92;&quot;:32931,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16690}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='xXTn-0' random-id='0d7bd6ca-e73d-26ec-a5ac-7e760ac249b1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;population&#92;&quot;:31242,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;population&#92;&quot;:6057,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;population&#92;&quot;:8532,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16814},{&#92;&quot;name&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;population&#92;&quot;:32931,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:16690}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "TqIu",
+      "id": "AjVT",
       "code_hash": "d7ab3bfb612d5a47767718c6ed30ad0e",
       "outputs": [
         {
@@ -383,20 +383,20 @@
       "console": []
     },
     {
-      "id": "HFEc",
+      "id": "pHFh",
       "code_hash": "b3b18d9e642a5dbbfb3417b17b9c4909",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='HFEc-0' random-id='038edaab-70b8-e8d3-a800-0015bd80af90'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Newton&#92;&quot;,&#92;&quot;population&#92;&quot;:90700,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:17077},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:14678},{&#92;&quot;name&#92;&quot;:&#92;&quot;Somerville&#92;&quot;,&#92;&quot;population&#92;&quot;:82149,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:9376},{&#92;&quot;name&#92;&quot;:&#92;&quot;Quincy&#92;&quot;,&#92;&quot;population&#92;&quot;:103434,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:8250}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='pHFh-0' random-id='00a56efc-d84b-0acb-d565-954a1d14ae3d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Newton&#92;&quot;,&#92;&quot;population&#92;&quot;:90700,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:17077},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:14678},{&#92;&quot;name&#92;&quot;:&#92;&quot;Somerville&#92;&quot;,&#92;&quot;population&#92;&quot;:82149,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:9376},{&#92;&quot;name&#92;&quot;:&#92;&quot;Quincy&#92;&quot;,&#92;&quot;population&#92;&quot;:103434,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:8250}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "bolY",
+      "id": "NCOB",
       "code_hash": "a90c229de86d55cd5d530b80cd87694e",
       "outputs": [
         {
@@ -409,33 +409,33 @@
       "console": []
     },
     {
-      "id": "saUw",
+      "id": "aqbW",
       "code_hash": "3e55a33fd809f27fd357d70c1c55fc19",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='saUw-0' random-id='bec646ac-6482-f5a4-3566-c7d46c3cf81e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;county_population&#92;&quot;:740754,&#92;&quot;share_of_county_pct&#92;&quot;:8.6},{&#92;&quot;name&#92;&quot;:&#92;&quot;Newton&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:90700,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:5.4},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:7.3},{&#92;&quot;name&#92;&quot;:&#92;&quot;Somerville&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:82149,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:4.9},{&#92;&quot;name&#92;&quot;:&#92;&quot;Quincy&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:103434,&#92;&quot;county_population&#92;&quot;:740754,&#92;&quot;share_of_county_pct&#92;&quot;:14.0}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;share_of_county_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='aqbW-0' random-id='c5e9e08b-bc5e-62c6-e4be-b5aed4da4a4d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:63925,&#92;&quot;county_population&#92;&quot;:740754,&#92;&quot;share_of_county_pct&#92;&quot;:8.6},{&#92;&quot;name&#92;&quot;:&#92;&quot;Newton&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:90700,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:5.4},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:7.3},{&#92;&quot;name&#92;&quot;:&#92;&quot;Somerville&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:82149,&#92;&quot;county_population&#92;&quot;:1668956,&#92;&quot;share_of_county_pct&#92;&quot;:4.9},{&#92;&quot;name&#92;&quot;:&#92;&quot;Quincy&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:103434,&#92;&quot;county_population&#92;&quot;:740754,&#92;&quot;share_of_county_pct&#92;&quot;:14.0}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;share_of_county_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "fxZS",
-      "code_hash": "8494f364866ba7017f253c673614e52f",
+      "id": "TRpd",
+      "code_hash": "14c4b2d1bd8b455db42c7efaf2c3c7de",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Joining towns to counties.</strong> </span>\n<span class=\"paragraph\">The query joins each town to its county row through the foreign key (<code>t.county = c.name</code>), so one result row carries columns from both tables. The table aliases <code>t</code> and <code>c</code> tell apart the two <code>name</code> and <code>population</code> columns. <code>share_of_county_pct</code> divides the town's population by its county's, and multiplies by <code>100.0</code> so the division keeps its decimals. The five towns are the same as in exercise C, now with their county and their share of its residents.</span></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Joining towns to counties.</strong></span>\n<span class=\"paragraph\">The query joins each town to its county row through the foreign key (<code>t.county = c.name</code>), so one result row carries columns from both tables. The table aliases <code>t</code> and <code>c</code> tell apart the two <code>name</code> and <code>population</code> columns. <code>share_of_county_pct</code> divides the town's population by its county's, and multiplies by <code>100.0</code> so the division keeps its decimals. The five towns are the same as in exercise C, now with their county and their share of its residents.</span></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "Vxnm",
+      "id": "TXez",
       "code_hash": "19905b2ac849960732f5993a6eb355d2",
       "outputs": [
         {
@@ -448,20 +448,20 @@
       "console": []
     },
     {
-      "id": "DnEU",
+      "id": "dNNg",
       "code_hash": "3c646d2de1df110536de16ea37161658",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='fd945956-f0d7-5ca7-7cdb-0ccfc72eff68'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns&#92;&quot;:2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns&#92;&quot;:1},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;towns&#92;&quot;:1}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='dNNg-0' random-id='15096f3e-488a-e771-a4a4-cd54b1fae0e4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns&#92;&quot;:2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns&#92;&quot;:1},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;towns&#92;&quot;:1}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "ulZA",
+      "id": "yCnT",
       "code_hash": "e6d98347e93a30a396d5dc513dd136ce",
       "outputs": [
         {
@@ -474,20 +474,20 @@
       "console": []
     },
     {
-      "id": "ecfG",
+      "id": "wlCL",
       "code_hash": "cd2a7c8908f4b4d3a326b3d562608cd1",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ecfG-0' random-id='fc2743dd-8360-0b16-7655-8cef81fcc08c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12}]&quot;' data-total-rows='3' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='wlCL-0' random-id='4fdc13ad-f88b-d7f8-5142-05d40c6f4c9e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12}]&quot;' data-total-rows='3' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "Pvdt",
+      "id": "kqZH",
       "code_hash": "a965a75acaf0ec53a54a78f3ebec6470",
       "outputs": [
         {
@@ -500,7 +500,137 @@
       "console": []
     },
     {
-      "id": "ZBYS",
+      "id": "XoRm",
+      "code_hash": "47937cc36be37e40571bcdea1adcfd83",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='XoRm-0' random-id='a71981e1-5a88-477b-6098-1ea21937bd54'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:60,&#92;&quot;towns_listed&#92;&quot;:60,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:54,&#92;&quot;towns_listed&#92;&quot;:54,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:34,&#92;&quot;towns_listed&#92;&quot;:34,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:32,&#92;&quot;towns_listed&#92;&quot;:32,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:28,&#92;&quot;towns_listed&#92;&quot;:28,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:27,&#92;&quot;towns_listed&#92;&quot;:27,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Franklin&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:26,&#92;&quot;towns_listed&#92;&quot;:26,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:23,&#92;&quot;towns_listed&#92;&quot;:23,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Bristol&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:20,&#92;&quot;towns_listed&#92;&quot;:20,&#92;&quot;agrees&#92;&quot;:true},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;towns_counted&#92;&quot;:20,&#92;&quot;towns_listed&#92;&quot;:20,&#92;&quot;agrees&#92;&quot;:true}]&quot;' data-total-rows='14' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns_counted&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;towns_listed&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;agrees&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nGfc",
+      "code_hash": "1b0d45986a917cf07e65f8a49cb41692",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nGfc-0' random-id='b338a7ce-3a31-108c-4c1e-e088c62560f5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;sum_of_counts&#92;&quot;:&#92;&quot;351&#92;&quot;,&#92;&quot;rows_in_towns&#92;&quot;:351}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;sum_of_counts&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;rows_in_towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BDRA",
+      "code_hash": "5f074893fca6113f1642683986aa46ff",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='BDRA-0' random-id='4d7a348a-f03b-2d16-4b83-7add90ec3d15'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;1668956&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;651079&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:39.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;740754&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;267818&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:36.2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;21061&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;5378&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:25.5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;823938&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;160867&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:19.5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;542090&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;86753&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:16.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;881248&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;61892&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:7.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;464151&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;15712&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:3.4},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;232570&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;3729&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:1.6},{&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;793144&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;0&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;total_population&#92;&quot;:&#92;&quot;128726&#92;&quot;,&#92;&quot;high_bill_population&#92;&quot;:&#92;&quot;0&#92;&quot;,&#92;&quot;high_bill_share_pct&#92;&quot;:0.0}]&quot;' data-total-rows='14' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_population&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;high_bill_population&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;high_bill_share_pct&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aUMF",
+      "code_hash": "a32aee460f3299e01d09b18716c010d2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='aUMF-0' random-id='1b509511-85bc-18b6-1118-35d86001ff2a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;total_population&#92;&quot;:&#92;&quot;7136171&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;total_population&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WOqd",
+      "code_hash": "588fcfae97ee423f223eee3ebc9412f5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Going Further</strong></span>\n<span class=\"paragraph\"><strong>Question: Which counties have the highest average bill, and does the answer change if you average over residents instead of towns?</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "VilT",
+      "code_hash": "2d9329478af01ce7f93b235bd0234cfb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='VilT-0' random-id='2925769d-b663-8835-8521-d673b9a7579c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:28,&#92;&quot;avg_bill_per_town&#92;&quot;:11148.464285714286,&#92;&quot;avg_bill_per_resident&#92;&quot;:11263.802246089796},{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:54,&#92;&quot;avg_bill_per_town&#92;&quot;:11327.037037037036,&#92;&quot;avg_bill_per_resident&#92;&quot;:10362.39413921038},{&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:1,&#92;&quot;avg_bill_per_town&#92;&quot;:9904.0,&#92;&quot;avg_bill_per_resident&#92;&quot;:9904.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:7,&#92;&quot;avg_bill_per_town&#92;&quot;:8458.285714285714,&#92;&quot;avg_bill_per_resident&#92;&quot;:8711.387778358103},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:34,&#92;&quot;avg_bill_per_town&#92;&quot;:9797.64705882353,&#92;&quot;avg_bill_per_resident&#92;&quot;:7947.998510810279},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:27,&#92;&quot;avg_bill_per_town&#92;&quot;:8264.62962962963,&#92;&quot;avg_bill_per_resident&#92;&quot;:7772.710867199174},{&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:4,&#92;&quot;avg_bill_per_town&#92;&quot;:6427.0,&#92;&quot;avg_bill_per_resident&#92;&quot;:7312.432636444328},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:20,&#92;&quot;avg_bill_per_town&#92;&quot;:6165.1,&#92;&quot;avg_bill_per_resident&#92;&quot;:7257.29472366822},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:60,&#92;&quot;avg_bill_per_town&#92;&quot;:6877.2,&#92;&quot;avg_bill_per_resident&#92;&quot;:6649.413700797051},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:15,&#92;&quot;avg_bill_per_town&#92;&quot;:6919.466666666666,&#92;&quot;avg_bill_per_resident&#92;&quot;:6169.961620157372}]&quot;' data-total-rows='14' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns_with_bill&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;avg_bill_per_town&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;avg_bill_per_resident&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rYrs",
+      "code_hash": "79d95fa4d7d61aa20b82f34bac0655a8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='rYrs-0' random-id='64566698-3aa8-4274-f1fd-ce2c5c8ccca5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:28,&#92;&quot;avg_bill_per_town&#92;&quot;:11148.464285714286,&#92;&quot;avg_bill_per_resident&#92;&quot;:11263.802246089796},{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:54,&#92;&quot;avg_bill_per_town&#92;&quot;:11327.037037037036,&#92;&quot;avg_bill_per_resident&#92;&quot;:10362.39413921038},{&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:1,&#92;&quot;avg_bill_per_town&#92;&quot;:9904.0,&#92;&quot;avg_bill_per_resident&#92;&quot;:9904.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:7,&#92;&quot;avg_bill_per_town&#92;&quot;:8458.285714285714,&#92;&quot;avg_bill_per_resident&#92;&quot;:8711.387778358103},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:34,&#92;&quot;avg_bill_per_town&#92;&quot;:9797.64705882353,&#92;&quot;avg_bill_per_resident&#92;&quot;:7947.998510810279},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:27,&#92;&quot;avg_bill_per_town&#92;&quot;:8264.62962962963,&#92;&quot;avg_bill_per_resident&#92;&quot;:7772.710867199174},{&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:4,&#92;&quot;avg_bill_per_town&#92;&quot;:6427.0,&#92;&quot;avg_bill_per_resident&#92;&quot;:7312.432636444328},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:20,&#92;&quot;avg_bill_per_town&#92;&quot;:6165.1,&#92;&quot;avg_bill_per_resident&#92;&quot;:7257.29472366822},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:60,&#92;&quot;avg_bill_per_town&#92;&quot;:6877.2,&#92;&quot;avg_bill_per_resident&#92;&quot;:6649.413700797051},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns_with_bill&#92;&quot;:15,&#92;&quot;avg_bill_per_town&#92;&quot;:6919.466666666666,&#92;&quot;avg_bill_per_resident&#92;&quot;:6169.961620157372}]&quot;' data-total-rows='14' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns_with_bill&quot;,[&quot;integer&quot;,&quot;u32&quot;]],[&quot;avg_bill_per_town&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;avg_bill_per_resident&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "fVKj",
+      "code_hash": "510a9a287d884b084fe52a0c1e6c3fed",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='fVKj-0' random-id='622f7fa5-cfaf-664d-7832-18953c8a600c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;count_agrees&#92;&quot;:true,&#92;&quot;per_town_diff&#92;&quot;:0.0,&#92;&quot;per_resident_diff&#92;&quot;:0.0}]&quot;' data-total-rows='14' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;count_agrees&quot;,[&quot;boolean&quot;,&quot;bool&quot;]],[&quot;per_town_diff&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;per_resident_diff&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cCDL",
+      "code_hash": "481aa1f83f89296da207de3b3e904d1f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='cCDL-0' random-id='05d6b610-dae2-5d0c-810a-1a46cfb4591e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;per_town&#92;&quot;:11148.0,&#92;&quot;rank_per_town&#92;&quot;:2,&#92;&quot;per_resident&#92;&quot;:11264.0,&#92;&quot;rank_per_resident&#92;&quot;:1},{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;per_town&#92;&quot;:11327.0,&#92;&quot;rank_per_town&#92;&quot;:1,&#92;&quot;per_resident&#92;&quot;:10362.0,&#92;&quot;rank_per_resident&#92;&quot;:2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;per_town&#92;&quot;:9904.0,&#92;&quot;rank_per_town&#92;&quot;:3,&#92;&quot;per_resident&#92;&quot;:9904.0,&#92;&quot;rank_per_resident&#92;&quot;:3},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;per_town&#92;&quot;:8458.0,&#92;&quot;rank_per_town&#92;&quot;:5,&#92;&quot;per_resident&#92;&quot;:8711.0,&#92;&quot;rank_per_resident&#92;&quot;:4},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;per_town&#92;&quot;:9798.0,&#92;&quot;rank_per_town&#92;&quot;:4,&#92;&quot;per_resident&#92;&quot;:7948.0,&#92;&quot;rank_per_resident&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;per_town&#92;&quot;:8265.0,&#92;&quot;rank_per_town&#92;&quot;:6,&#92;&quot;per_resident&#92;&quot;:7773.0,&#92;&quot;rank_per_resident&#92;&quot;:6},{&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;per_town&#92;&quot;:6427.0,&#92;&quot;rank_per_town&#92;&quot;:9,&#92;&quot;per_resident&#92;&quot;:7312.0,&#92;&quot;rank_per_resident&#92;&quot;:7},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;per_town&#92;&quot;:6165.0,&#92;&quot;rank_per_town&#92;&quot;:11,&#92;&quot;per_resident&#92;&quot;:7257.0,&#92;&quot;rank_per_resident&#92;&quot;:8},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;per_town&#92;&quot;:6877.0,&#92;&quot;rank_per_town&#92;&quot;:8,&#92;&quot;per_resident&#92;&quot;:6649.0,&#92;&quot;rank_per_resident&#92;&quot;:9},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;per_town&#92;&quot;:6919.0,&#92;&quot;rank_per_town&#92;&quot;:7,&#92;&quot;per_resident&#92;&quot;:6170.0,&#92;&quot;rank_per_resident&#92;&quot;:10}]&quot;' data-total-rows='14' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;per_town&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;rank_per_town&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;per_resident&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;rank_per_resident&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MrXF",
+      "code_hash": "b1a674ba94cf76f6a757742cbd442593",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Question:</strong> </span>\n<span class=\"paragraph\">Which counties have the highest average bill, and does the answer change if you average over residents instead of towns?</span>\n<span class=\"paragraph\"><strong>Method:</strong> </span>\n<span class=\"paragraph\">For each county, the query computes two averages with GROUP BY county. The per-town average is a plain avg(), so every town counts once. The per-resident average weights each town's bill by its population, giving the bill of the town a typical resident lives in. rank() numbers the counties under each measure.</span>\n<span class=\"paragraph\"><strong>Answer:</strong></span>\n<span class=\"paragraph\">Yes. 11 of the 14 counties change rank. Norfolk and Middlesex swap the top spot: Middlesex has the higher average per town (11,327), and Norfolk has the higher average per resident (11,264). Hampshire rises from 11th to 8th and Suffolk from 9th to 7th, which implies their larger towns have higher bills than their small ones. Barnstable falls from 7th to 10th and Hampden from 12th to last, which implies the opposite. A per-town average counts a town of a few hundred people the same as a city, so \"the county's average bill\" needs to say which kind it is: per resident for a question about households, per town for a question about municipalities.</span>\n<span class=\"paragraph\"><strong>Check:</strong></span>\n<span class=\"paragraph\">I computed the same two averages in polars on town_rows. The SQL and polars results agree in all 14 counties (counts equal, differences of 0), and towns_with_bill sums to 351, so no town is missing a bill and neither average skips any rows.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
       "code_hash": "c64d616861c10560c7a19125454b29b2",
       "outputs": [
         {
@@ -513,20 +643,20 @@
       "console": []
     },
     {
-      "id": "aLJB",
+      "id": "rEll",
       "code_hash": "26c29b84d27276e5089e7e93b9a706f9",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='aLJB-0' random-id='b7124f8b-3f24-0c24-e0cc-7e5d3ddce7dd'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns&#92;&quot;:2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns&#92;&quot;:1},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;towns&#92;&quot;:1}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='rEll-0' random-id='39bdff7a-b102-820e-8a19-00edb7dbe72f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;towns&#92;&quot;:26},{&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;towns&#92;&quot;:13},{&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;towns&#92;&quot;:12},{&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;towns&#92;&quot;:5},{&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;towns&#92;&quot;:2},{&#92;&quot;county&#92;&quot;:&#92;&quot;Barnstable&#92;&quot;,&#92;&quot;towns&#92;&quot;:1},{&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;towns&#92;&quot;:1}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "nHfw",
+      "id": "dGlV",
       "code_hash": "dc5486f8a0542c682bf19aef50190e8a",
       "outputs": [
         {
@@ -539,7 +669,7 @@
       "console": []
     },
     {
-      "id": "xXTn",
+      "id": "SdmI",
       "code_hash": "9515b9e216d9b7f586517edd61034cda",
       "outputs": [
         {
@@ -552,20 +682,20 @@
       "console": []
     },
     {
-      "id": "AjVT",
+      "id": "lgWD",
       "code_hash": "4bf85498e810420ebb569c0797c110e8",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='AjVT-0' random-id='5d3ab110-a6c2-4241-19ee-a04f233c46ec'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders&#92;&quot;:16282}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='lgWD-0' random-id='290e1cf4-d267-df0a-83cb-615c798ccab3'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders&#92;&quot;:16282}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "pHFh",
+      "id": "yOPj",
       "code_hash": "1754cc0a1be9c542861085cc24cb0bdb",
       "outputs": [
         {
@@ -578,7 +708,7 @@
       "console": []
     },
     {
-      "id": "NCOB",
+      "id": "fwwy",
       "code_hash": "a29ff83358cedb190f2d82bd8c63e255",
       "outputs": [
         {
@@ -591,7 +721,7 @@
       "console": []
     },
     {
-      "id": "aqbW",
+      "id": "LJZf",
       "code_hash": "81283c0067831d792da9437eb5bc36ee",
       "outputs": [
         {
