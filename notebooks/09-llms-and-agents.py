@@ -440,7 +440,7 @@ def _():
     def text_of(model_reply):
         return "".join(block.text for block in model_reply.content if block.type == "text")
 
-    SENTENCE = "Two children, a house around 800,000 dollars, close to Boston."
+    SENTENCE = "Four kids, need a place near Framingham, about $700,000."
     return SENTENCE, text_of
 
 
@@ -803,6 +803,29 @@ def _(mo):
     5. In `explain_result`, delete *and compute no new ones*, and run it again. Does `numbers_not_given` list anything now?
 
     **Going further.** Ask your agent to add a third value, the number of bedrooms, to the JSON and to `check_values`.
+    """)
+    return
+
+
+@app.cell
+def _(os):
+    _key = os.environ["OPENROUTER_API_KEY"]
+    len(_key), _key[:8], _key != _key.strip()
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **1. **"Four kids, need a place near Framingham, about $700,000." → price 700000, county Middlesex. That's correct, since Framingham is in Middlesex. In the plain reply, though, the model called it "a family of four", misreading four kids as four people.
+
+    **2.** "Quiet street, good schools, around 650,000 dollars." → price 650000, county None. The model did not guess a county, and check_values caught the missing one, so find_towns stopped before the query. But the message ("not a county in the database: None") would confuse a buyer. The product should check for a missing county separately and ask the buyer which town or area they mean. Another run might also guess a county instead of returning None, and check_values would not catch a real county name, so asking is safer than relying on the model to leave it empty.
+
+    **3.** I changed "county" to "town" in INSTRUCTIONS. The model still answered Middlesex, but under a "town" key instead of "county" (all 3 runs). check_values caught it, because it found no "county" key, so find_towns stopped before the query. Its message ("not a county in the database: None") made it look like the county was missing, when it was really under the wrong key. One word in the instructions changed the shape of the reply, and only the check on the code side stopped it.
+
+    **4.** "We want to live where people earn well." I predicted highest income, and the model picked highest income. "We need to be near a commuter train." fits no label, but the model still picked cheapest homes. The check only confirms the reply is one of the three labels, so a valid but wrong label passes. To let it say nothing fits, I would add a fourth allowed reply, "none", to the system text ("…or none if nothing fits"). The code would treat "none" separately and tell the buyer the product can't sort by that yet, instead of sorting by a label they never asked for.
+
+    **5.** After I deleted "and compute no new ones", I ran explain_result 7 times. Only one run added a new number: 5,920, the gap between Sharon's $13,720 and Canton's $7,800, and numbers_not_given listed it. The subtraction is right, but our code never computed it, so it would need checking before being shown to anyone. Without the rule, new numbers appear only sometimes, so a few clean runs prove nothing. The check is what catches them.
     """)
     return
 
