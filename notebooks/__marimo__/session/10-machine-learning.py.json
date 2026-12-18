@@ -889,6 +889,214 @@
       "console": []
     },
     {
+      "id": "yaRB",
+      "code_hash": "88b1b0c0da99f4dabfaad02ec52d54cc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>1.</strong> My product could predict a category: whether a country's electricity access will rise by at least 5 percentage points over the next five years, yes or no. Each row would be one of the 54 African countries on a cutoff year. The features would come only from that year and earlier, to avoid data leakage. They would be the country's electricity access in the cutoff year, its change over the previous four years, the logarithm of its GDP per capita, and its UN M49 subregion from countries. The answer is known for any cutoff year with data five years later, so the latest usable cutoff is 2019, whose answer is the 2024 value. </span>\n<span class=\"paragraph\">Two limits: the six countries already at 95% or more cannot rise 5 points, so the model learns little from them, and the World Bank revises past estimates, so the 2014 values in today's data are not exactly what an analyst saw in 2014.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TTiJ",
+      "code_hash": "2a83f4b73ef07fd8ee2e17cd5fe74813",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>2.</strong> I would compare the model with two baselines. The first is DummyClassifier, which predicts the more common answer for every country. The second is stronger: predict that each country repeats its last period, answering yes if its access rose 5 points or more over the previous four years. A model worth showing has to beat both. I would split by time, as in section 4 of the notebook. The training rows are the table on 2014, whose answers are the changes from 2014 to 2019, and I would compare models only by their cross-validated accuracy on those rows. The test rows are the table on 2019, whose answers are the changes from 2019 to 2024. I would measure the chosen model on them once and not change it afterwards. There are only 54 rows in each table, so one country more or less moves accuracy by about +2 points. I would keep to a logistic regression rather than a forest, which would memorise so few rows, and show the test accuracy beside every prediction so the analyst knows how far to trust it.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mRZM",
+      "code_hash": "a90c229de86d55cd5d530b80cd87694e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Going Further</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Tpvk",
+      "code_hash": "eea8b3ae8649f9f8321a239114e27fcc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[5574, 54]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "zDQS",
+      "code_hash": "a7c82ce30be836e152d03c2e9116a187",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[53, 52]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "OWVx",
+      "code_hash": "7ab72f2da7f0e3cec807094635127504",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "viye",
+      "code_hash": "85836ecd5b28eb72a5c39c9e438ba831",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.567</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gxjF",
+      "code_hash": "413c1bc3f7bf98088f089dd74f3d7c67",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.625</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mLip",
+      "code_hash": "0a6142a63903c0962ee77642a3e72121",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.665</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "KbqS",
+      "code_hash": "0547a981f940dbbc3d04d53a191aa129",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"validation\": \"text/plain+float:0.776\", \"training countries\": \"text/plain+float:1.0\"}"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "FPCc",
+      "code_hash": "0f8e29ee30c870e85d8ed7628f888061",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.702</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "isFY",
+      "code_hash": "e9ef59aaf531da4a35e32453f962c6e4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>The choice.</strong> The random forest on access, change_before and log_gdp has the highest validation accuracy, 0.776, against 0.665 for the logistic regression on the same features and 0.567 for the baseline. It is right for every training country (1.0), so it overfits, but its validation result is still the best of every model tried. Unlike in the notebook, the more flexible model wins here. It cannot be read through coefficients the way the logistic regression can.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UwNL",
+      "code_hash": "57bb4bed1587c7c708dc87075895c044",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "{\"chosen model\": \"text/plain+float:0.769\", \"baseline\": \"text/plain+float:0.692\", \"share who rose\": \"text/plain+float:0.692\"}"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bgsG",
+      "code_hash": "770f7e00891d7ebb00d7d9ac2202a112",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The chosen model is right for 0.769 of the test countries, about 40 of 52, close to its validation accuracy of 0.776. The baseline is right for 0.692, because 69% of countries rose at least 5 points from 2019 to 2024, so always answering yes does well. The forest beats it by about 4 countries. With so few rows, one country more or less moves accuracy by about 2 points, so the lead is real but small.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bsFf",
+      "code_hash": "ff4ef84a66ce9bd1d427037c6be39d2e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Chance that electricity access rises at least 5 points from 2024 to 2029, for <strong>52</strong> countries. A model of this kind, trained on one period, was right for 77% of countries in the next.</span></span><marimo-ui-element object-id='bsFf-0' random-id='ee2a9971-6320-6962-17d5-ef78c3d87db2'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Mauritius&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.5,&#92;&quot;chance&#92;&quot;:0.01},{&#92;&quot;name&#92;&quot;:&#92;&quot;Seychelles&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.0,&#92;&quot;chance&#92;&quot;:0.01},{&#92;&quot;name&#92;&quot;:&#92;&quot;Algeria&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.3,&#92;&quot;chance&#92;&quot;:0.02},{&#92;&quot;name&#92;&quot;:&#92;&quot;Egypt, Arab Rep.&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.0,&#92;&quot;chance&#92;&quot;:0.02},{&#92;&quot;name&#92;&quot;:&#92;&quot;Morocco&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.0,&#92;&quot;chance&#92;&quot;:0.08},{&#92;&quot;name&#92;&quot;:&#92;&quot;Tunisia&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:100.0,&#92;&quot;change_2020_2024&#92;&quot;:0.1,&#92;&quot;chance&#92;&quot;:0.08},{&#92;&quot;name&#92;&quot;:&#92;&quot;Kenya&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:77.0,&#92;&quot;change_2020_2024&#92;&quot;:5.5,&#92;&quot;chance&#92;&quot;:0.25},{&#92;&quot;name&#92;&quot;:&#92;&quot;South Africa&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:90.2,&#92;&quot;change_2020_2024&#92;&quot;:0.2,&#92;&quot;chance&#92;&quot;:0.28},{&#92;&quot;name&#92;&quot;:&#92;&quot;Comoros&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:91.7,&#92;&quot;change_2020_2024&#92;&quot;:6.1,&#92;&quot;chance&#92;&quot;:0.35},{&#92;&quot;name&#92;&quot;:&#92;&quot;Sao Tome and Principe&#92;&quot;,&#92;&quot;access_2024&#92;&quot;:77.7,&#92;&quot;change_2020_2024&#92;&quot;:0.9,&#92;&quot;chance&#92;&quot;:0.37}]&quot;' data-total-rows='52' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;access_2024&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;change_2020_2024&quot;,[&quot;number&quot;,&quot;f64&quot;]],[&quot;chance&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "URvZ",
+      "code_hash": "a03a055b8ce40d5ef056702b274dd75e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The sentence gives the test result, so an analyst knows how far to trust each chance. The forest was right for 77% of countries on a period it had never seen, against 69% for always answering yes.</span>\n<span class=\"paragraph\"><strong>The chances need care. </strong>The model learned from 2019 to 2024, when 69% of countries raised electricity access by at least 5 points, and it predicts for 2024 to 2029. If progress slows, the chances will be too high. The six countries already at 100% access get a chance close to zero, which is correct but adds nothing an analyst doesn't already know. The model learned from only 52 countries, and the same kind of model was right for every one of its 2014 training countries, so a single country's chance can shift a lot with small changes in the data. An analyst should trust the order of the list more than the exact chances, as the notebook advises for the marketing team.</span>\n<span class=\"paragraph\"><strong>What differs from the notebook. </strong>The table function is my own, built from my product's data, with one row per country. Its join to the value five years ahead is a left join, so the 2024 table keeps its countries even though no 2029 values exist yet. The notebook did not need this. The names start with country_ because marimo allows each name in only one cell. And here the random forest, not the logistic regression, had the best validation accuracy, so it is the model I chose and tested.</span>\n<span class=\"paragraph\"><strong>How useful the prediction is. </strong>The results are only modestly useful. The forest beats always answering yes by about 4 of 52 countries (0.769 against 0.692), and one country more or less moves accuracy by about 2 points, so the lead could disappear in another period. I chose among five models using only 53 training rows, so the winner may owe part of its validation score to chance; the test result, close to validation, reduces that worry but does not remove it. The ends of the list add little: the lowest chances go to the six countries already at 100%, which cannot rise 5 points, and an analyst can already see each country's recent progress in the change_2020_2024 column and in my product's trend chart. The question also fits some countries poorly, because a 5-point rise means nothing for a country near universal access. Leaving those countries out, or asking whether a country will reach universal access by 2030, would make the prediction more useful. For these reasons I kept the model in this notebook and did not add it to my product.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "kLmu",
       "code_hash": "2c2b7d577b3975da6e6c77d2ec73d704",
       "outputs": [

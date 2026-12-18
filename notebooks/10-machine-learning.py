@@ -886,6 +886,253 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    **1.** My product could predict a category: whether a country's electricity access will rise by at least 5 percentage points over the next five years, yes or no. Each row would be one of the 54 African countries on a cutoff year. The features would come only from that year and earlier, to avoid data leakage. They would be the country's electricity access in the cutoff year, its change over the previous four years, the logarithm of its GDP per capita, and its UN M49 subregion from countries. The answer is known for any cutoff year with data five years later, so the latest usable cutoff is 2019, whose answer is the 2024 value.
+
+    Two limits: the six countries already at 95% or more cannot rise 5 points, so the model learns little from them, and the World Bank revises past estimates, so the 2014 values in today's data are not exactly what an analyst saw in 2014.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **2.** I would compare the model with two baselines. The first is DummyClassifier, which predicts the more common answer for every country. The second is stronger: predict that each country repeats its last period, answering yes if its access rose 5 points or more over the previous four years. A model worth showing has to beat both. I would split by time, as in section 4 of the notebook. The training rows are the table on 2014, whose answers are the changes from 2014 to 2019, and I would compare models only by their cross-validated accuracy on those rows. The test rows are the table on 2019, whose answers are the changes from 2019 to 2024. I would measure the chosen model on them once and not change it afterwards. There are only 54 rows in each table, so one country more or less moves accuracy by about +2 points. I would keep to a logistic regression rather than a forest, which would memorise so few rows, and show the test accuracy beside every prediction so the analyst knows how far to trust it.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Going Further**
+    """)
+    return
+
+
+@app.cell
+def _(mo, pl):
+    _data = mo.notebook_dir().parent.parent / "africa-basic-services" / "db" / "data"
+    observations = pl.read_parquet(_data / "observations.parquet")
+    countries = pl.read_parquet(_data / "countries.parquet")
+    observations.height, countries.height
+    return countries, observations
+
+
+@app.cell
+def _(observations, pl):
+    def country_table(cutoff, back=4, ahead=5, rise=5):
+        electricity = observations.filter(pl.col("indicator_code") == "EG.ELC.ACCS.ZS")
+        gdp = observations.filter(pl.col("indicator_code") == "NY.GDP.PCAP.CD")
+        now = electricity.filter(pl.col("year") == cutoff).select(
+            "country_code", pl.col("value").alias("access")
+        )
+        before = electricity.filter(pl.col("year") == cutoff - back).select(
+            "country_code", pl.col("value").alias("access_before")
+        )
+        after = electricity.filter(pl.col("year") == cutoff + ahead).select(
+            "country_code", pl.col("value").alias("access_after")
+        )
+        income = gdp.filter(pl.col("year") == cutoff).select(
+            "country_code", pl.col("value").log().alias("log_gdp")
+        )
+        return (
+            now.join(before, on="country_code")
+            .join(after, on="country_code", how="left")
+            .join(income, on="country_code")
+            .with_columns(
+                (pl.col("access") - pl.col("access_before")).alias("change_before"),
+                ((pl.col("access_after") - pl.col("access")) >= rise)
+                .cast(pl.Int8)
+                .alias("rose"),
+            )
+            .sort("country_code")
+        )
+
+
+    country_training = country_table(2014)
+    country_test = country_table(2019)
+    country_training.height, country_test.height
+    return country_table, country_test, country_training
+
+
+@app.cell
+def _(country_training, cross_val_score):
+    def country_validation(model, columns):
+        scores = cross_val_score(
+            model,
+            country_training.select(columns),
+            country_training["rose"],
+            cv=5,
+            scoring="accuracy",
+        )
+        return round(float(scores.mean()), 3)
+
+    return (country_validation,)
+
+
+@app.cell
+def _(DummyClassifier, country_validation):
+    country_first_features = ["access", "change_before"]
+    country_validation(DummyClassifier(), country_first_features)
+    return (country_first_features,)
+
+
+@app.cell
+def _(LogisticRegression, country_first_features, country_validation):
+    country_validation(LogisticRegression(), country_first_features)
+    return
+
+
+@app.cell
+def _(LogisticRegression, country_first_features, country_validation):
+    country_more_features = country_first_features + ["log_gdp"]
+    country_validation(LogisticRegression(), country_more_features)
+    return (country_more_features,)
+
+
+@app.cell
+def _(
+    RandomForestClassifier,
+    accuracy_score,
+    country_more_features,
+    country_training,
+    country_validation,
+):
+    country_forest = RandomForestClassifier(random_state=0).fit(
+        country_training.select(country_more_features), country_training["rose"]
+    )
+    {
+        "validation": country_validation(
+            RandomForestClassifier(random_state=0), country_more_features
+        ),
+        "training countries": round(
+            accuracy_score(
+                country_training["rose"],
+                country_forest.predict(country_training.select(country_more_features)),
+            ),
+            3,
+        ),
+    }
+    return (country_forest,)
+
+
+@app.cell
+def _(RandomForestClassifier, country_more_features, country_validation):
+    country_validation(
+        RandomForestClassifier(min_samples_leaf=10, random_state=0), country_more_features
+    )
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **The choice.** The random forest on access, change_before and log_gdp has the highest validation accuracy, 0.776, against 0.665 for the logistic regression on the same features and 0.567 for the baseline. It is right for every training country (1.0), so it overfits, but its validation result is still the best of every model tried. Unlike in the notebook, the more flexible model wins here. It cannot be read through coefficients the way the logistic regression can.
+    """)
+    return
+
+
+@app.cell
+def _(
+    DummyClassifier,
+    accuracy_score,
+    country_forest,
+    country_more_features,
+    country_test,
+    country_training,
+):
+    _baseline = DummyClassifier().fit(
+        country_training.select(country_more_features), country_training["rose"]
+    )
+    country_test_accuracy = round(
+        float(
+            accuracy_score(
+                country_test["rose"],
+                country_forest.predict(country_test.select(country_more_features)),
+            )
+        ),
+        3,
+    )
+    {
+        "chosen model": country_test_accuracy,
+        "baseline": round(
+            float(
+                accuracy_score(
+                    country_test["rose"],
+                    _baseline.predict(country_test.select(country_more_features)),
+                )
+            ),
+            3,
+        ),
+        "share who rose": round(float(country_test["rose"].mean()), 3),
+    }
+    return (country_test_accuracy,)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The chosen model is right for 0.769 of the test countries, about 40 of 52, close to its validation accuracy of 0.776. The baseline is right for 0.692, because 69% of countries rose at least 5 points from 2019 to 2024, so always answering yes does well. The forest beats it by about 4 countries. With so few rows, one country more or less moves accuracy by about 2 points, so the lead is real but small.
+    """)
+    return
+
+
+@app.cell
+def _(
+    RandomForestClassifier,
+    countries,
+    country_more_features,
+    country_table,
+    country_test,
+    country_test_accuracy,
+    mo,
+    pl,
+):
+    _model = RandomForestClassifier(random_state=0).fit(
+        country_test.select(country_more_features), country_test["rose"]
+    )
+    _today = country_table(2024).drop("access_after", "rose")
+    country_chances = (
+        _today.with_columns(
+            pl.Series(
+                "chance", _model.predict_proba(_today.select(country_more_features))[:, 1]
+            ).round(2)
+        )
+        .join(countries.select("country_code", "name"), on="country_code")
+        .select("name", "access", pl.col("change_before").round(1), "chance")
+        .rename({"access": "access_2024", "change_before": "change_2020_2024"})
+        .sort("chance")
+    )
+    mo.vstack(
+        [
+            mo.md(
+                f"Chance that electricity access rises at least 5 points from 2024 to 2029, for "
+                f"**{country_chances.height}** countries. A model of this kind, trained on one "
+                f"period, was right for {country_test_accuracy:.0%} of countries in the next."
+            ),
+            country_chances,
+        ]
+    )
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The sentence gives the test result, so an analyst knows how far to trust each chance. The forest was right for 77% of countries on a period it had never seen, against 69% for always answering yes.
+
+    **The chances need care. **The model learned from 2019 to 2024, when 69% of countries raised electricity access by at least 5 points, and it predicts for 2024 to 2029. If progress slows, the chances will be too high. The six countries already at 100% access get a chance close to zero, which is correct but adds nothing an analyst doesn't already know. The model learned from only 52 countries, and the same kind of model was right for every one of its 2014 training countries, so a single country's chance can shift a lot with small changes in the data. An analyst should trust the order of the list more than the exact chances, as the notebook advises for the marketing team.
+
+    **What differs from the notebook. **The table function is my own, built from my product's data, with one row per country. Its join to the value five years ahead is a left join, so the 2024 table keeps its countries even though no 2029 values exist yet. The notebook did not need this. The names start with country_ because marimo allows each name in only one cell. And here the random forest, not the logistic regression, had the best validation accuracy, so it is the model I chose and tested.
+
+    **How useful the prediction is. **The results are only modestly useful. The forest beats always answering yes by about 4 of 52 countries (0.769 against 0.692), and one country more or less moves accuracy by about 2 points, so the lead could disappear in another period. I chose among five models using only 53 training rows, so the winner may owe part of its validation score to chance; the test result, close to validation, reduces that worry but does not remove it. The ends of the list add little: the lowest chances go to the six countries already at 100%, which cannot rise 5 points, and an analyst can already see each country's recent progress in the change_2020_2024 column and in my product's trend chart. The question also fits some countries poorly, because a 5-point rise means nothing for a country near universal access. Leaving those countries out, or asking whether a country will reach universal access by 2030, would make the prediction more useful. For these reasons I kept the model in this notebook and did not add it to my product.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     # 9. Traditional Machine Learning and Deep Learning
 
     **Deep learning** trains a **neural network**, a model made of many layers of simple calculations, on large amounts of raw data. The language model in notebook 9 is one.
