@@ -855,6 +855,7 @@ def _():
         ("A family home in Quincy, 750 thousand.", 750_000, "Norfolk"),
         ("We are moving to Pittsfield and can spend $350,000.", 350_000, "Berkshire"),
         ("Wellesley, a house with a yard, about $1,200,000.", 1_200_000, "Norfolk"),
+            ("A house in Franklin for about $600,000.", 600_000, "Norfolk"),
     ]
     len(TEST_SENTENCES)
     return (TEST_SENTENCES,)
@@ -914,6 +915,20 @@ def _(mo):
     2. In a markdown cell, write the count, the cost of one request, and what that cost would be if 1,000 people used your product once a day for a month.
 
     **Going further.** Write a second version of `INSTRUCTIONS`, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Prediction**
+
+    The model will answer "Franklin" instead of "Norfolk", because Franklin is also the name of a county.
+
+    **Result**
+
+    The model got it wrong. It answered Franklin instead of Norfolk, mixing up the town of Franklin with Franklin County. Prediction confirmed. Before I added the sentence the test scored 10 of 10. With it, 10 of 11. check_values would not catch this, because Franklin is a real county, so the product would show the wrong towns with no warning. Only a test with a known answer finds this kind of mistake.
     """)
     return
 

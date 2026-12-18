@@ -813,12 +813,12 @@
     },
     {
       "id": "cEAS",
-      "code_hash": "5809e7899751aff59a1e34cc4df7359d",
+      "code_hash": "4c52e2211e25363213b04ca6b1b931b0",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<pre class='text-xs'>10</pre>"
+            "text/html": "<pre class='text-xs'>11</pre>"
           }
         }
       ],
@@ -831,7 +831,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='iXej-0' random-id='c395f5ce-889c-3227-011c-3da2eb081fd6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We want a house in Norfolk County for about &#36;650,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;650,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;650000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Looking around Worcester, budget 400k.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;400,000 Worcester&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;400000 Worcester&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A condo near Cambridge, 1.1 million dollars.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,100,000 Middlesex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1100000 Middlesex&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Something in Springfield for &#36;300,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;300,000 Hampden&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;300000 Hampden&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Our budget is half a million and we like Salem.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;500,000 Essex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;500000 Essex&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Retiring to Barnstable on the Cape, around &#36;900,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;900,000 Barnstable&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;900000 Barnstable&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Close to Amherst for my job at the university, &#36;550,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;550,000 Hampshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;550000 Hampshire&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A family home in Quincy, 750 thousand.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;750,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;750000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We are moving to Pittsfield and can spend &#36;350,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;350,000 Berkshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;350000 Berkshire&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Wellesley, a house with a yard, about &#36;1,200,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,200,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1200000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true}]&quot;' data-total-rows='10' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;sentence&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;expected&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;the model&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;right&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='iXej-0' random-id='08851092-e90d-3a68-7e2a-f7d844efe657'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We want a house in Norfolk County for about &#36;650,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;650,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;650000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Looking around Worcester, budget 400k.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;400,000 Worcester&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;400000 Worcester&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A condo near Cambridge, 1.1 million dollars.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,100,000 Middlesex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1100000 Middlesex&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Something in Springfield for &#36;300,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;300,000 Hampden&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;300000 Hampden&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Our budget is half a million and we like Salem.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;500,000 Essex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;500000 Essex&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Retiring to Barnstable on the Cape, around &#36;900,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;900,000 Barnstable&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;900000 Barnstable&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Close to Amherst for my job at the university, &#36;550,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;550,000 Hampshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;550000 Hampshire&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A family home in Quincy, 750 thousand.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;750,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;750000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We are moving to Pittsfield and can spend &#36;350,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;350,000 Berkshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;350000 Berkshire&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Wellesley, a house with a yard, about &#36;1,200,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,200,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1200000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true}]&quot;' data-total-rows='11' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;sentence&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;expected&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;the model&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;right&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -857,7 +857,7 @@
         {
           "type": "data",
           "data": {
-            "application/json": "{\"right\": \"10 of 10\", \"input tokens\": 936, \"output tokens\": 168, \"at most, in dollars\": \"text/plain+float:0.000965\"}"
+            "application/json": "{\"right\": \"10 of 11\", \"input tokens\": 1028, \"output tokens\": 184, \"at most, in dollars\": \"text/plain+float:0.001058\"}"
           }
         }
       ],
@@ -871,6 +871,19 @@
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Divide the cost by the number of sentences to get the cost of one user's request. Most of the input tokens are the instructions, sent again with every request.</span>\n<h2 id=\"d-a-sentence-of-your-own\">\u270f\ufe0f D \u00b7 A Sentence of Your Own</h2>\n<ol>\n<li>Add one sentence to <code>TEST_SENTENCES</code>, with its answer, that you expect the model to get wrong. Run the test again. Did it?</li>\n<li>In a markdown cell, write the count, the cost of one request, and what that cost would be if 1,000 people used your product once a day for a month.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write a second version of <code>INSTRUCTIONS</code>, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "llzG",
+      "code_hash": "bc05aa91efe71028f5992126e7087a9b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Prediction</strong></span>\n<span class=\"paragraph\">The model will answer \"Franklin\" instead of \"Norfolk\", because Franklin is also the name of a county.</span>\n<span class=\"paragraph\"><strong>Result</strong></span>\n<span class=\"paragraph\">The model got it wrong. It answered Franklin instead of Norfolk, mixing up the town of Franklin with Franklin County. Prediction confirmed. Before I added the sentence the test scored 10 of 10. With it, 10 of 11. check_values would not catch this, because Franklin is a real county, so the product would show the wrong towns with no warning. Only a test with a known answer finds this kind of mistake.</span></span>"
           }
         }
       ],
