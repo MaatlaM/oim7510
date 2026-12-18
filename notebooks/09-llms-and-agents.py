@@ -186,7 +186,7 @@ def _(mo):
 @app.cell
 def _(count_next_letters, random, town_names):
     LETTERS_LOOKED_AT = 1
-    TEMPERATURE = 2.0
+    TEMPERATURE = 1.0
 
     _generator = random.Random(7)
     _counts = count_next_letters(town_names, LETTERS_LOOKED_AT)
@@ -231,6 +231,42 @@ def _(mo):
     With 5 letters there are more than 14 million possible contexts, and the names contain 1,786 of them. For 90% of those, only one letter ever came next, so the model has nothing to choose from and copies: 93% of what it writes is a real town. Counting either knows too little or only repeats what it saw.
 
     A real model looks at thousands of pieces of text before the next one, and there are about 100,000 different pieces. No collection of text has every combination, so counting cannot work at that size. The model needs to learn which contexts are *similar*, so that a context it never saw can borrow from ones it did. That is what a neural network does, and the next section trains one.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **A1**
+
+    **Prediction**
+
+    More real towns with 3 letters. Longer contexts leave fewer choices for the next letter, so the model copies names it has seen.
+
+    **Result**
+
+    0 of 12 with 1 letter, 7 of 12 with 3. Prediction confirmed.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **A2**
+
+    At 0.3 the names are short and repetitive (m, wan, bon, we) because the most common letters dominate, including the end of a name. At 2.0 they are long and unpronounceable (gashfinachestin) because rare letters get picked more often and the model rarely chooses to stop.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **A3**
+
+    "Wobury" sounds like a Massachusetts town but is not one. To know that, a person would need to know the actual list of towns, for example that Woburn and Newbury exist but Wobury does not. Nothing in the name itself gives it away. The model only learned which letters follow which, not which towns exist.
     """)
     return
 

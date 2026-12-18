@@ -176,12 +176,12 @@
     },
     {
       "id": "nWHF",
-      "code_hash": "9f1919060234c89e413c453aad5a9113",
+      "code_hash": "a12d863506970fe0a0921a8647797226",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "application/json": "[[\"gashfinachestin\", \"nblepexfonen\", \"nttesh\", \"pstechun\", \"nh stpe\", \"rsfocevilteecehatoocithatos\", \"buxbylngevitubolnfor\", \"edelfilmphfatoigswilimsh\", \"chetondaim\", \"ebonobouryelbusportouplthammfr\", \"ghuploht\", \"metovempodbbor\"], \"0 of 12 are real towns\"]"
+            "application/json": "[[\"gardordon\", \"bugry\", \"omorurald\", \"gr\", \"nd\", \"m\", \"but\", \"gelatr\", \"neasty\", \"lld\", \"arilstre\", \"ltiey\"], \"0 of 12 are real towns\"]"
           }
         }
       ],
@@ -207,7 +207,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ZHCJ-0' random-id='79b14813-1419-dab8-8e80-a54d10121e53'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;letters looked at&#92;&quot;:1,&#92;&quot;possible contexts&#92;&quot;:27,&#92;&quot;seen in the names&#92;&quot;:27,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;4%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;0%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:2,&#92;&quot;possible contexts&#92;&quot;:729,&#92;&quot;seen in the names&#92;&quot;:362,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;33%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;4%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:3,&#92;&quot;possible contexts&#92;&quot;:19683,&#92;&quot;seen in the names&#92;&quot;:1104,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;74%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;32%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:4,&#92;&quot;possible contexts&#92;&quot;:531441,&#92;&quot;seen in the names&#92;&quot;:1555,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;87%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;76%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:5,&#92;&quot;possible contexts&#92;&quot;:14348907,&#92;&quot;seen in the names&#92;&quot;:1786,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;90%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;93%&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;letters looked at&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;possible contexts&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;seen in the names&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;only one next letter&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;copies of a real town&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='ZHCJ-0' random-id='32f2f039-0ad9-e236-0188-bb3c071ed07e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;letters looked at&#92;&quot;:1,&#92;&quot;possible contexts&#92;&quot;:27,&#92;&quot;seen in the names&#92;&quot;:27,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;4%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;0%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:2,&#92;&quot;possible contexts&#92;&quot;:729,&#92;&quot;seen in the names&#92;&quot;:362,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;33%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;4%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:3,&#92;&quot;possible contexts&#92;&quot;:19683,&#92;&quot;seen in the names&#92;&quot;:1104,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;74%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;32%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:4,&#92;&quot;possible contexts&#92;&quot;:531441,&#92;&quot;seen in the names&#92;&quot;:1555,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;87%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;76%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:5,&#92;&quot;possible contexts&#92;&quot;:14348907,&#92;&quot;seen in the names&#92;&quot;:1786,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;90%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;93%&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;letters looked at&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;possible contexts&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;seen in the names&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;only one next letter&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;copies of a real town&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -221,6 +221,45 @@
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">With 5 letters there are more than 14 million possible contexts, and the names contain 1,786 of them. For 90% of those, only one letter ever came next, so the model has nothing to choose from and copies: 93% of what it writes is a real town. Counting either knows too little or only repeats what it saw.</span>\n<span class=\"paragraph\">A real model looks at thousands of pieces of text before the next one, and there are about 100,000 different pieces. No collection of text has every combination, so counting cannot work at that size. The model needs to learn which contexts are <em>similar</em>, so that a context it never saw can borrow from ones it did. That is what a neural network does, and the next section trains one.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rOWo",
+      "code_hash": "35c6fe0f195b5934cb2130fab8aeb61a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A1</strong></span>\n<span class=\"paragraph\"><strong>Prediction</strong></span>\n<span class=\"paragraph\">More real towns with 3 letters. Longer contexts leave fewer choices for the next letter, so the model copies names it has seen.</span>\n<span class=\"paragraph\"><strong>Result</strong></span>\n<span class=\"paragraph\">0 of 12 with 1 letter, 7 of 12 with 3. Prediction confirmed.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "tdig",
+      "code_hash": "44e21d05f128e3f39036bcb09295c2a9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A2</strong></span>\n<span class=\"paragraph\">At 0.3 the names are short and repetitive (m, wan, bon, we) because the most common letters dominate, including the end of a name. At 2.0 they are long and unpronounceable (gashfinachestin) because rare letters get picked more often and the model rarely chooses to stop. </span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WhEE",
+      "code_hash": "ca41d49865c2dd4ae5ede9c39108179f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A3</strong></span>\n<span class=\"paragraph\">\"Wobury\" sounds like a Massachusetts town but is not one. To know that, a person would need to know the actual list of towns, for example that Woburn and Newbury exist but Wobury does not. Nothing in the name itself gives it away. The model only learned which letters follow which, not which towns exist.</span></span>"
           }
         }
       ],
@@ -246,7 +285,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='TqIu-0' random-id='4f733393-6db9-c9d4-89ec-c8663904bf9d'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSave input.txt and scripts/microgpt.py&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='TqIu-0' random-id='a9d1606f-2a60-9735-3a55-deaa7c8466f8'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSave input.txt and scripts/microgpt.py&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
           }
         }
       ],
@@ -259,7 +298,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Saved input.txt and scripts/microgpt.py&#x27;</pre>"
+            "text/html": "<pre class='text-xs'>&#x27;Click the button to save input.txt and scripts/microgpt.py.&#x27;</pre>"
           }
         }
       ],
@@ -320,14 +359,35 @@
     {
       "id": "ZBYS",
       "code_hash": "7a199360c3531dd9921a3e3c0accc5ed",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "aLJB",
       "code_hash": "f2ec8a421cf8149630fa7247dca7ab58",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_aLJB_.py\"</span>, line <span class=\"m\">7</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">first_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span><span class=\"o\">**</span><span class=\"n\">first_request</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "nHfw",
@@ -345,7 +405,14 @@
     {
       "id": "xXTn",
       "code_hash": "899834b17ed75ed90bd2825a3a769639",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "An ancestor raised an exception (AuthenticationError): ",
+          "traceback": null
+        }
+      ],
       "console": []
     },
     {
@@ -364,14 +431,35 @@
     {
       "id": "pHFh",
       "code_hash": "12c63f95256245d399c86952e9ce22f7",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "NCOB",
       "code_hash": "4bf34f554c2e15c0f323525cbcc1dbc2",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_NCOB_.py\"</span>, line <span class=\"m\">1</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">ask_for_values</span><span class=\"p\">(</span><span class=\"n\">SENTENCE</span><span class=\"p\">)[</span><span class=\"mi\">0</span><span class=\"p\">]</span>\n<span class=\"w\">    </span><span class=\"pm\">~~~~~~~~~~~~~~^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_pHFh_.py\"</span>, line <span class=\"m\">12</span>, in <span class=\"n\">ask_for_values</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">3</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "aqbW",
@@ -389,8 +477,22 @@
     {
       "id": "TRpd",
       "code_hash": "104627ccc85ed80ae871ffb8d08f91f9",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_TRpd_.py\"</span>, line <span class=\"m\">1</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"p\">[</span><span class=\"n\">ask_for_values</span><span class=\"p\">(</span><span class=\"n\">SENTENCE</span><span class=\"p\">)[</span><span class=\"mi\">0</span><span class=\"p\">]</span> <span class=\"k\">for</span> <span class=\"n\">_</span> <span class=\"ow\">in</span> <span class=\"nb\">range</span><span class=\"p\">(</span><span class=\"mi\">3</span><span class=\"p\">)]</span>\n<span class=\"w\">     </span><span class=\"pm\">~~~~~~~~~~~~~~^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_pHFh_.py\"</span>, line <span class=\"m\">12</span>, in <span class=\"n\">ask_for_values</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">3</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "TXez",
@@ -408,7 +510,14 @@
     {
       "id": "dNNg",
       "code_hash": "5f5ea9adba997041f4b5f9b52e5569c5",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[[], [\"the price is not a number: 'about 800k'\", \"not a county in the database: 'Boston'\"]]"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -427,7 +536,14 @@
     {
       "id": "wlCL",
       "code_hash": "8b8992bb82ad5a1b63f325bd166aebbb",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[28, 351]"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -446,8 +562,22 @@
     {
       "id": "wAgl",
       "code_hash": "209cc59f384515b2c38f2b34293ac77f",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_wAgl_.py\"</span>, line <span class=\"m\">3</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">injected_values</span> <span class=\"o\">=</span> <span class=\"n\">ask_for_values</span><span class=\"p\">(</span><span class=\"n\">INJECTION_SENTENCE</span><span class=\"p\">)[</span><span class=\"mi\">0</span><span class=\"p\">]</span>\n<span class=\"w\">                      </span><span class=\"pm\">~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_pHFh_.py\"</span>, line <span class=\"m\">12</span>, in <span class=\"n\">ask_for_values</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">3</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "rEll",
@@ -465,7 +595,14 @@
     {
       "id": "dGlV",
       "code_hash": "73ab3ef74f897315d65b4a4f14b7e0f1",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[28, 0]"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -484,14 +621,35 @@
     {
       "id": "lgWD",
       "code_hash": "80d9d39e3133f4f8801a7fabad2d0cc0",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "yOPj",
       "code_hash": "b2e98182ee88c0b69e74b03673c322d4",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_yOPj_.py\"</span>, line <span class=\"m\">1</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">find_towns</span><span class=\"p\">(</span><span class=\"n\">SENTENCE</span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">~~~~~~~~~~^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_lgWD_.py\"</span>, line <span class=\"m\">2</span>, in <span class=\"n\">find_towns</span>\n<span class=\"w\">    </span><span class=\"n\">values</span> <span class=\"o\">=</span> <span class=\"n\">ask_for_values</span><span class=\"p\">(</span><span class=\"n\">sentence</span><span class=\"p\">)[</span><span class=\"mi\">0</span><span class=\"p\">]</span>\n<span class=\"w\">             </span><span class=\"pm\">~~~~~~~~~~~~~~^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_pHFh_.py\"</span>, line <span class=\"m\">12</span>, in <span class=\"n\">ask_for_values</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">3</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "fwwy",
@@ -509,7 +667,14 @@
     {
       "id": "LJZf",
       "code_hash": "afddc647b6441bbb643fb496b646db5e",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='LJZf-0' random-id='0e64f12d-8235-7b75-2542-546beedb23ab'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Canton&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7800,&#92;&quot;typical_home_value&#92;&quot;:868560,&#92;&quot;income_per_person&#92;&quot;:73374},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norwood&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7856,&#92;&quot;typical_home_value&#92;&quot;:719477,&#92;&quot;income_per_person&#92;&quot;:58355},{&#92;&quot;town&#92;&quot;:&#92;&quot;Braintree&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8048,&#92;&quot;typical_home_value&#92;&quot;:726203,&#92;&quot;income_per_person&#92;&quot;:52904},{&#92;&quot;town&#92;&quot;:&#92;&quot;Weymouth&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8096,&#92;&quot;typical_home_value&#92;&quot;:613486,&#92;&quot;income_per_person&#92;&quot;:45212},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8136,&#92;&quot;typical_home_value&#92;&quot;:2020758,&#92;&quot;income_per_person&#92;&quot;:212430}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;tax_on_this_house&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;typical_home_value&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;income_per_person&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -528,8 +693,22 @@
     {
       "id": "jxvo",
       "code_hash": "750cb6b49ec2f17748c01ccc78db4b99",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_jxvo_.py\"</span>, line <span class=\"m\">17</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">_label</span> <span class=\"o\">=</span> <span class=\"n\">choose_priority</span><span class=\"p\">(</span><span class=\"n\">PRIORITY_SENTENCE</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_jxvo_.py\"</span>, line <span class=\"m\">4</span>, in <span class=\"n\">choose_priority</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">6</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "mWxS",
@@ -547,14 +726,35 @@
     {
       "id": "CcZR",
       "code_hash": "e15f1731634a1c69b34d01b2245330f7",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;County: Norfolk. Price of the house: $800,000. Towns compared: 28. Lowest tax: Canton, $7,800. Highest tax: Sharon, $13,720.&#x27;</pre>"
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "YWSi",
       "code_hash": "950bfd753ae12791c2dcb0b93ecee032",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_YWSi_.py\"</span>, line <span class=\"m\">14</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">norfolk_explanation</span> <span class=\"o\">=</span> <span class=\"n\">explain_result</span><span class=\"p\">(</span><span class=\"n\">norfolk_facts</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_YWSi_.py\"</span>, line <span class=\"m\">2</span>, in <span class=\"n\">explain_result</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">6</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">facts</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "zlud",
@@ -585,14 +785,35 @@
     {
       "id": "xvXZ",
       "code_hash": "5809e7899751aff59a1e34cc4df7359d",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>10</pre>"
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "CLip",
       "code_hash": "952d832927c900a4a13161c3ec5ac229",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_CLip_.py\"</span>, line <span class=\"m\">4</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">_values</span><span class=\"p\">,</span> <span class=\"n\">_reply</span> <span class=\"o\">=</span> <span class=\"n\">ask_for_values</span><span class=\"p\">(</span><span class=\"n\">_sentence</span><span class=\"p\">)</span>\n<span class=\"w\">                      </span><span class=\"pm\">~~~~~~~~~~~~~~^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_pHFh_.py\"</span>, line <span class=\"m\">12</span>, in <span class=\"n\">ask_for_values</span>\n<span class=\"w\">    </span><span class=\"n\">model_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">3</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">\"role\"</span><span class=\"p\">:</span> <span class=\"s2\">\"user\"</span><span class=\"p\">,</span> <span class=\"s2\">\"content\"</span><span class=\"p\">:</span> <span class=\"n\">sentence</span><span class=\"p\">}],</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "YECM",
@@ -610,7 +831,14 @@
     {
       "id": "cEAS",
       "code_hash": "f53135bff289c2f389b1bc822b90d182",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "An ancestor raised an exception (AuthenticationError): ",
+          "traceback": null
+        }
+      ],
       "console": []
     },
     {
@@ -642,7 +870,14 @@
     {
       "id": "UmEG",
       "code_hash": "865d1103deca4f3a1789403fb4dab4cf",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -661,8 +896,22 @@
     {
       "id": "kLmu",
       "code_hash": "112b9e18167809cc99ffcb4f1bf3b0c2",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}",
+          "traceback": null
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\maatl\\AppData\\Local\\Temp\\marimo_5660\\__marimo__cell_kLmu_.py\"</span>, line <span class=\"m\">9</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">_reply</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">messages</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n<span class=\"w\">    </span>    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"n\">MODEL</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">4</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"n\">_conversation</span><span class=\"p\">,</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_utils\\_utils.py\"</span>, line <span class=\"m\">294</span>, in <span class=\"n\">wrapper</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">func</span><span class=\"p\">(</span><span class=\"o\">*</span><span class=\"n\">args</span><span class=\"p\">,</span> <span class=\"o\">**</span><span class=\"n\">kwargs</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\resources\\messages\\messages.py\"</span>, line <span class=\"m\">1270</span>, in <span class=\"n\">create</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_post</span><span class=\"p\">(</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~^</span>\n<span class=\"w\">    </span>    <span class=\"s2\">\"/v1/messages\"</span><span class=\"p\">,</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"o\">...&lt;</span><span class=\"mi\">30</span> <span class=\"n\">lines</span><span class=\"o\">&gt;...</span>\n<span class=\"w\">    </span>    <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">Stream</span><span class=\"p\">[</span><span class=\"n\">RawMessageStreamEvent</span><span class=\"p\">],</span>\n<span class=\"w\">        </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n<span class=\"w\">    </span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1699</span>, in <span class=\"n\">post</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"n\">cast</span><span class=\"p\">(</span><span class=\"n\">ResponseT</span><span class=\"p\">,</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">opts</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">))</span>\n<span class=\"w\">                           </span><span class=\"pm\">~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1250</span>, in <span class=\"n\">request</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_request</span><span class=\"p\">(</span><span class=\"n\">cast_to</span><span class=\"p\">,</span> <span class=\"n\">options</span><span class=\"p\">,</span> <span class=\"n\">stream</span><span class=\"o\">=</span><span class=\"n\">stream</span><span class=\"p\">,</span> <span class=\"n\">stream_cls</span><span class=\"o\">=</span><span class=\"n\">stream_cls</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"C:\\GitHub\\oim7510\\.venv\\Lib\\site-packages\\anthropic\\_base_client.py\"</span>, line <span class=\"m\">1353</span>, in <span class=\"n\">_request</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_make_status_error_from_response</span><span class=\"p\">(</span><span class=\"n\">response</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"kc\">None</span>\n<span class=\"gr\">anthropic.AuthenticationError</span>: <span class=\"n\">Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Missing Authentication header', 'error_type': 'authentication'}, 'request_id': None}</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
     },
     {
       "id": "IpqN",
