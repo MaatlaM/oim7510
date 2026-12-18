@@ -698,6 +698,58 @@
       "console": []
     },
     {
+      "id": "CLxn",
+      "code_hash": "f43315104b35ec4514150da33ac3a693",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.659</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vMJz",
+      "code_hash": "04f45f28cc9a5fd77dedef2979a37c8d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0.831</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "IvOR",
+      "code_hash": "daf2ca30a303d613900258b96f19e035",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>2.</strong> Yes, gradient boosting overfits. It is right for 0.831 of the training customers it learned from, but only 0.659 on validation, a gap of 0.172. Like the random forest, it has learned patterns in its training customers that don't carry over to new ones.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CbFQ",
+      "code_hash": "4e2abe45a99e4fd6f90273b62afcbdb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>3.</strong> I would give the marketing team the logistic regression on days_since_last and log_orders. Its validation accuracy is 0.695, the highest of every model tried. The forest with min_samples_leaf=10 gets 0.686, gradient boosting 0.659, the random forest about 0.64, and the baseline 0.506. The more flexible models read five features and still don't beat it. Its lead over the limited forest is small, about 24 of 2,707 training customers. What settles the choice is that the logistic regression doesn't overfit, since its training and validation accuracy are almost equal, and it is the only model the team can read. Its coefficients show that a longer gap since the last order lowers the chance of buying again, and more orders raise it. I compared validation accuracies only.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "zlud",
       "code_hash": "210f00eb4d640ce5df09e856fa2fd56a",
       "outputs": [

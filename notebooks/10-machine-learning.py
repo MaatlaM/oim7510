@@ -690,6 +690,50 @@ def _(mo):
     return
 
 
+@app.cell
+def _(more_features, validation_accuracy):
+    from sklearn.ensemble import HistGradientBoostingClassifier
+
+    validation_accuracy(HistGradientBoostingClassifier(random_state=0), more_features)
+    return (HistGradientBoostingClassifier,)
+
+
+@app.cell
+def _(
+    HistGradientBoostingClassifier,
+    accuracy_score,
+    more_features,
+    training_features,
+):
+    boosting_model = HistGradientBoostingClassifier(random_state=0).fit(
+        training_features.select(more_features), training_features["bought_again"]
+    )
+    round(
+        accuracy_score(
+            training_features["bought_again"],
+            boosting_model.predict(training_features.select(more_features)),
+        ),
+        3,
+    )
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **2.** Yes, gradient boosting overfits. It is right for 0.831 of the training customers it learned from, but only 0.659 on validation, a gap of 0.172. Like the random forest, it has learned patterns in its training customers that don't carry over to new ones.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **3.** I would give the marketing team the logistic regression on days_since_last and log_orders. Its validation accuracy is 0.695, the highest of every model tried. The forest with min_samples_leaf=10 gets 0.686, gradient boosting 0.659, the random forest about 0.64, and the baseline 0.506. The more flexible models read five features and still don't beat it. Its lead over the limited forest is small, about 24 of 2,707 training customers. What settles the choice is that the logistic regression doesn't overfit, since its training and validation accuracy are almost equal, and it is the only model the team can read. Its coefficients show that a longer gap since the last order lowers the chance of buying again, and more orders raise it. I compared validation accuracies only.
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
