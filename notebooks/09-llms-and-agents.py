@@ -321,6 +321,24 @@ def _(get_microgpt, mo, requests, town_names):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    num docs: 351, so it trained on the town names. The Terminal shows only the last step, because each step prints over the previous one: loss 2.98 at step 1000.
+
+    The made-up names included bongham, neston, bratham and wentham, as in the notebook.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Nobody told the model that Massachusetts town names often end in -ham or -ton (Waltham, Framingham, Boston, Newton), but 5 of its names end in -ham and 2 in -ton. It learned those endings only from the 351 names it was trained on.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     ## ✏️ B · Train It Again
 
     1. Read what it printed. *Check yourself: the loss at step 1 is about 3.1. Over the next few hundred steps it falls, and it moves up and down because each step trains on one name. When we ran it, the made-up names included* bongham, wentham, bratham *and* neston.
@@ -330,6 +348,26 @@ def _(mo):
     A real LLM is this program at a much larger size: pieces of words in place of letters, billions of numbers in place of 4,192, and much of the text people have published in place of 351 names. Training it this way gives a model that continues documents. A second stage of training, on conversations that people wrote and rated, makes it answer questions the way ChatGPT does.
 
     **Going further.** Read Karpathy's post, then ask your agent to explain the `gpt` function line by line.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Test 1**
+
+    **Temperature 0.5 to 1.0:** The names got stranger and less like towns (noudrhanf, cakeangn). Only 1 ended in -ham, down from 5. The loss did not change, because temperature only affects how names are picked after training.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Test 2**
+
+    **Steps 1000 to 200 (temperature back at 0.5):** No name ended in -ham, so the model had not trained long enough to learn that ending. Many names also started the same way (mar- four times). The loss looks lower, but it is measured on one name only, so it can't be compared between runs.
     """)
     return
 
